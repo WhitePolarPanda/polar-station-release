@@ -7,7 +7,7 @@ Keep your terminals, coding agents and files together in one workspace. Start a 
 This is the permanent home for Polar Station downloads, documentation and issues. Bookmark this repository for future releases. To get notified on GitHub, choose **Watch → Custom → Releases**.
 
 > [!IMPORTANT]
-> **Version 0.1.0 is not notarized by Apple.**
+> **Version 0.1.0 is waiting for Apple notarization.**
 
 ## Get started on a Mac
 
