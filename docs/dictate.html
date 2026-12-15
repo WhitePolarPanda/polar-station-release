@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Generated from the Markdown edition of this guide. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Set up and test Dictate</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 6 of 8</p>
+<h1>Set up and test Dictate</h1>
+<p>Dictate turns speech into text. You can set it up without installing the Codex CLI. In Polar Station, you can test your microphone and check transcription from <strong>Local Diagnostics</strong> before dictating into a session.</p>
+<h2>Choose and test your microphone</h2>
+<ol>
+<li>
+<p>If <strong>Local Diagnostics</strong> is closed, press <strong>Option-Command-0</strong>. Find <strong>Dictate</strong>. If the card shows <strong>Verified</strong>, click its header to expand it.</p>
+</li>
+<li>
+<p>Click <strong>Allow Microphone</strong> if it appears. If access is already allowed, skip to step 3.</p>
+<p><img src="images/mic-access.png" alt="Allow Microphone under Microphone permission." /></p>
+<p>When macOS names <strong>Polar Station</strong> in the prompt, click <strong>Allow</strong>. The description may mention Ghostty, the terminal engine.</p>
+<p><img src="images/microphone-permission.png" alt="The macOS permission prompt asking whether Polar Station can use the microphone" /></p>
+</li>
+<li>
+<p>Next to <strong>Microphone</strong>, click <strong>Change</strong> or <strong>Change input</strong>. In <strong>Input device</strong>, choose <strong>System default</strong> or select a microphone by name.</p>
+</li>
+<li>
+<p>Click <strong>Test mic</strong> and speak. Check that the input level meter moves. Click <strong>Stop test</strong> to finish early. The test runs for up to 10 seconds and keeps the audio on your Mac.</p>
+<p><img src="images/dictate-input-test.png" alt="The Test mic and Stop test buttons above the input meter, with Save microphone below it." /></p>
+</li>
+<li>
+<p>Click <strong>Save microphone</strong> to use the selected input. To leave the editor and discard any unsaved selection, click <strong>Cancel</strong>.</p>
+</li>
+</ol>
+<h2>Verify transcription in Local Diagnostics</h2>
+<p>If the <strong>Dictate</strong> card already shows <strong>Verified</strong>, you can start dictating into a session.</p>
+<ol>
+<li>Check that <strong>Account</strong> shows <strong>Account connected</strong>. If it doesn't, click <strong>Recheck</strong> to pick up an existing Codex sign-in. If you still need to sign in, choose <strong>Account settings</strong> and follow the prompts, then click <strong>Recheck</strong>.</li>
+<li>Click <strong>Try Dictate</strong>, say a short sentence, then click <strong>Stop</strong> in the recording preview.</li>
+<li>Check that the <strong>Dictate</strong> card shows <strong>Verified</strong> with a green checkmark.</li>
+</ol>
+<h2>Dictate into a session</h2>
+<ol>
+<li>Open a <a href="first-setup.html">shell</a> or an agent session and click the microphone button in the input bar. Say “Meet at the lighthouse”, then click the button again to stop.</li>
+<li>When text appears in the <strong>Dictate</strong> preview, click <strong>Insert</strong> to place it in the input bar. Check that the sentence appears in the input bar. Clear it without sending if you are in a shell.</li>
+</ol>
+<p>If you previously denied microphone access, open <strong>System Settings → Privacy &amp; Security → Microphone</strong> and turn on <strong>Polar Station</strong>. If the input level meter stays still, select the microphone you want to use and run <strong>Test mic</strong> again.</p>
+<hr />
+<p><a href="remote.html">← Connect to a remote host</a> · <a href="setup.html">All chapters</a> · <a href="global-dictation.html">Use global dictation on Mac →</a></p>
+</main>
+</body>
+</html>

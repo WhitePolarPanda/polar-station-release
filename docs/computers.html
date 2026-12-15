@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Generated from the Markdown edition of this guide. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Work across computers</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">Polar Station</a> / <a href="guide.html">User Guide</a> · Chapter 6 of 9</p>
+<h1>Work across computers</h1>
+<p>First <a href="remote.html">verify the destination host</a>. Use one saved host for each computer. For example, <strong>Observatory</strong> may have a local network address and a second address reachable through a gateway.</p>
+<h2>Add another way to reach the same computer</h2>
+<ol>
+<li>Open <strong>Settings → Remote hosts</strong>. Select <strong>Observatory</strong> and edit its SSH connection. Keep the working address while you add another.</li>
+<li>Choose <strong>+ Add address</strong> and enter the alternate hostname and port. Only include addresses that reach the same intended server and account.</li>
+<li>For a route through a jump host, first add and verify the gateway as a separate SSH host. In a managed connection, choose that gateway under <strong>Route</strong> on the destination address. The route picker appears when an eligible gateway is available. Keep the other row direct if it works without the gateway.</li>
+<li>Test the connection and save the verified settings. Open a shell on <strong>Observatory</strong>. Check <code>hostname</code> and <code>pwd</code>. The prompt should belong to the destination, even when the route passes through the gateway.</li>
+</ol>
+<h2>Move from home to another network</h2>
+<p>Station can try multiple configured paths to reach the same host. If the key is waiting for authorization, choose <strong>Unlock and connect</strong> and approve the expected Touch ID request. If a route is unavailable, check that the alternate address or gateway is reachable from the new network.</p>
+<p>During <strong>Reconnecting…</strong>, leave the original pane open. When <strong>Connection restored</strong> appears, inspect the output before repeating any command. If automatic retries pause, open <strong>Details</strong>, fix the network or sign-in issue, then use the retry action. If the session ended, <a href="continue.html">resume your work</a> instead.</p>
+<hr />
+<p><a href="idea-explorer.html">← Idea Explorer (experimental)</a> · <a href="guide.html">All chapters</a> · <a href="messages.html">Dictate and edit a message →</a></p>
+</main>
+</body>
+</html>

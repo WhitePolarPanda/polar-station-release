@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Generated from the Markdown edition of this guide. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Work with multiple agents</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">Polar Station</a> / <a href="guide.html">User Guide</a> · Chapter 3 of 9</p>
+<h1>Work with multiple agents</h1>
+<p>Use two <a href="codex.html">Codex</a> conversations for this exercise. You can also try the experimental <a href="claude-code.html">Claude Code integration</a> for the second conversation. Use a <a href="workspace.html">workspace</a> with a project folder you can read.</p>
+<h2>Give each agent a different job</h2>
+<ol>
+<li>In <strong>Forecast</strong>, press <strong>Option-Command-K</strong>. Choose the machine and folder containing your notes. Ask Codex, <code>Summarize the latest observation in notes.md. Do not change files.</code> Substitute a file that exists.</li>
+<li>Open <strong>Add Session</strong> again. Start a second Codex session. Set the host and folder explicitly. Ask, <code>List any missing dates in notes.md. Do not change files.</code> If the agents run on different computers, first check that both have the intended version of the file.</li>
+<li>Click the first pane, check its name in the input bar and ask a follow-up. Read the result in that pane. Switching panes changes the recipient. It does not send the other agent a copy of the conversation.</li>
+<li>Open a shell alongside them to inspect the file. To avoid conflicting edits, choose one agent to write and ask the other to review.</li>
+</ol>
+<h2>Bring back a group</h2>
+<p>Open <strong>Resume</strong> with <strong>Option-Command-L</strong>. On the original machine, select the Codex conversations you want to reopen and review the selection before opening them. For conversations spread across different machines, try <a href="columbus.html">Columbus</a>.</p>
+<hr />
+<p><a href="workspace.html">← Organize a workspace</a> · <a href="guide.html">All chapters</a> · <a href="columbus.html">Find a session with Columbus →</a></p>
+</main>
+</body>
+</html>
