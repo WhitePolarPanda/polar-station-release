@@ -6,14 +6,13 @@ Keep your terminals, coding agents and files together in one workspace. Start a 
 
 This is the permanent home for Polar Station downloads, documentation and issues. Bookmark this repository for future releases. To get notified on GitHub, choose **Watch → Custom → Releases**.
 
-> [!IMPORTANT]
-> **Version 0.1.0 is waiting for Apple notarization.**
-
 ## Get started on a Mac
 
-1. For all features, use an Apple Silicon Mac running macOS 26 or later. Download `Polar-Station-macOS-arm64-UNNOTARIZED.dmg` from the [latest release](https://github.com/WhitePolarPanda/polar-station-release/releases/latest).
+1. For all features, use an Apple Silicon Mac running macOS 26 or later. Download the disk image from the [latest release](https://github.com/WhitePolarPanda/polar-station-release/releases/latest).
 2. Open the disk image, drag **Polar Station** into **Applications**, then open the app.
 3. Press **⌘⌥0** (Command + Option + zero) to open **Setup & diagnostics**. The illustrated [Quick Start](https://whitepolarpanda.github.io/polar-station-release/quick-start.html) walks you through connecting a server, setting up your agents and trying voice input.
+
+*Apple notarization is pending. You can also [build Polar Station from source](https://github.com/WhitePolarPanda/polar-station/blob/v0.1.0/BUILD_MACOS.md).*
 
 The main app targets macOS 15. The bundled Graphviz tools target macOS 26, so some graph layouts may be unavailable on macOS 15.
 
