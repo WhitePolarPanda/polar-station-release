@@ -12,7 +12,7 @@ This is the permanent home for Polar Station downloads, documentation and issues
 2. Open the disk image, drag **Polar Station** into **Applications**, then open the app.
 3. Press **⌘⌥0** (Command + Option + zero) to open **Setup & diagnostics**. The illustrated [Quick Start](https://whitepolarpanda.github.io/polar-station-release/quick-start.html) walks you through connecting a server, setting up your agents and trying voice input.
 
-*Apple notarization is pending. You can also [build Polar Station from source](https://github.com/WhitePolarPanda/polar-station/blob/v0.1.0/BUILD_MACOS.md).*
+*The Mac download is signed and notarized. You can also [build Polar Station from source](https://github.com/WhitePolarPanda/polar-station/blob/v0.1.0/BUILD_MACOS.md).*
 
 The main app targets macOS 15. The bundled Graphviz tools target macOS 26, so some graph layouts may be unavailable on macOS 15.
 
