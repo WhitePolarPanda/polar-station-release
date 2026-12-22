@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- Generated from the Markdown edition of this guide. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Set up your local terminal</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 2 of 8</p>
+<h1>Set up your local terminal</h1>
+<p>After opening Polar Station for the first time, check Station Host and install tmux if needed. Then open a Shell session to check that your terminal works.</p>
+<h2>Check Station Host and tmux</h2>
+<p><strong>Press <kbd>Option</kbd> + <kbd>Command</kbd> + <kbd>0</kbd> (zero)</strong> to open <strong>Local Diagnostics</strong>, even before Station Host connects. Press it again to close Control Center.</p>
+<p>You can also choose <strong>Polar Station → Local Diagnostics</strong> from the macOS menu bar.</p>
+<ol>
+<li>
+<p>Confirm that <strong>Station Host</strong> shows <strong>Connected</strong>.</p>
+</li>
+<li>
+<p>Under <strong>Terminal</strong>, click <strong>Install tmux</strong> if tmux is missing. When installation finishes, return to <strong>Local Diagnostics</strong> and check that Polar Station can find tmux.</p>
+<p>If the installer opens a Shell pane, complete its prompts. Return to <strong>Local Diagnostics</strong> and click <strong>Refresh</strong>. Skip installation if tmux is already available.</p>
+</li>
+</ol>
+<p><img src="images/tmux-installed.png" alt="A connected Station Host and an installed copy of tmux in Local Diagnostics." /></p>
+<p>If Station Host still shows <strong>Not connected</strong>, quit and reopen Polar Station, then check <strong>Local Diagnostics</strong> again.</p>
+<h2>Open a local Shell session</h2>
+<ol>
+<li>
+<p>From the main window, create a <strong>Shell</strong> session. The keyboard shortcut is <strong>Option-Command-J</strong>.</p>
+</li>
+<li>
+<p>In <strong>Add Session</strong>, choose <strong>Shell</strong> and <strong>This computer</strong>. Enter a session name and choose an existing working directory. Click <strong>New &amp; Open</strong>.</p>
+<p><img src="images/add-session.png" alt="The Add Session dialog set to Shell and This computer, with fields for the session name and working directory" /></p>
+</li>
+<li>
+<p>In the terminal, run this command.</p>
+<pre><code class="language-sh">pwd
+</code></pre>
+</li>
+<li>
+<p>Check that the terminal prints the directory you chose. The screenshots use a session named <strong>Forecast</strong> in <code>/tmp</code>. Your own directory may differ.</p>
+<p><img src="images/shell-pwd.png" alt="The Polar Station terminal prints the selected working directory /tmp after running pwd" /></p>
+</li>
+</ol>
+<p>If you only need a shell, try <a href="workspace.html">organizing your workspace</a>.</p>
+<hr />
+<p><a href="install.html">← Install Polar Station on Mac</a> · <a href="setup.html">All chapters</a> · <a href="codex.html">Set up Codex →</a></p>
+</main>
+</body>
+</html>

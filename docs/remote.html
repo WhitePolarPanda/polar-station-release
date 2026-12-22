@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Generated from the Markdown edition of this guide. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Connect to a remote host</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 5 of 8</p>
+<h1>Connect to a remote host</h1>
+<p>Have the SSH hostname, port and login name ready. Station reads the server fingerprint on first contact. Verify it with the administrator through a separate trusted channel. The example name <strong>Observatory</strong> below stands for your own server.</p>
+<h2>Why we recommend a Polar Private Key</h2>
+<p>A <strong>Polar Private Key</strong> is a hardware-backed SSH key for Polar Station. Look for <strong>Polar SSH private</strong> in the <strong>Key source</strong> menu. When you connect, the server checks a signature against the public key you installed on your account.</p>
+<ul>
+<li><strong>Mac</strong> — Choose <strong>Secure Enclave · Polar SSH private</strong> on a supported Mac. The Secure Enclave protects the ECDSA P-384 key. You can require Touch ID to authorize its use.</li>
+<li><strong>Linux</strong> — Choose <strong>TPM · Polar SSH private</strong> when the private signing service and a compatible Trusted Platform Module (TPM) are available. The service stores encrypted key data on disk. Copying that data to another computer does not transfer the ability to sign.</li>
+</ul>
+<p>Polar Station limits signing to approved accounts and verified servers. On Mac, only the signed Polar Station Host can request those signatures. Station keeps the public key and the settings it needs to use the hardware. It does not save an exportable private key file or offer the key through a general-purpose SSH agent. A script or coding agent cannot simply copy the key into another SSH client. An agent working in an already connected shell still has that account’s permissions.</p>
+<h2>When to disable SSH password login</h2>
+<blockquote>
+<p><strong>Keep your current session open until you have tested another way in.</strong> Installing a public key adds it to your server account. The server controls whether it also accepts passwords. Once SSH password login is disabled, even the correct password will not open a new SSH session.</p>
+</blockquote>
+<p>Choose a recovery method that works without your everyday computer.</p>
+<ol>
+<li><strong>Register a second key.</strong> Use an independent key, for example a FIDO2 security key with a compatible SSH client and server. Add its public key to the same account. From another computer, open a new connection using only that key. Store it separately from your laptop.</li>
+<li><strong>Or verify console access.</strong> Confirm you can sign in at the server itself or through a trusted management console. You or an administrator must be able to install a replacement public key or restore password login.</li>
+</ol>
+<p><strong>If recovery works, we recommend disabling SSH password login.</strong> First sign in with your Polar Private Key in a new session. Once both that key and your recovery route work, disable SSH password login for your account or ask the server administrator to do it. Keep the original session open and test a fresh key-based connection again before disconnecting.</p>
+<p><strong>If you need password login, use a strong password.</strong> Without a working recovery route, keep or restore SSH password login where server policy allows. Use a password manager to generate a random password of at least 16 characters, unique to this account. Make sure you can access the manager if you lose this device. Use the hardware key for everyday sign-ins. If passwords are prohibited, arrange another recovery route with the administrator first.</p>
+<h2>Add the machine</h2>
+<ol>
+<li>
+<p>Press <strong>⌘⌥0</strong> and choose <strong>Remote hosts → + Add host</strong>. Under <strong>SSH backend</strong>, keep the default <strong>Polar SSH</strong> selection. Enter <strong>Host or IP</strong>, <strong>Port</strong> and <strong>Username</strong>. Give the machine a recognizable display name. Replace <code>sky.example</code> and <code>sam</code> with your own server and account.</p>
+<p><img src="images/ssh-setup.png" alt="Add host with Polar SSH selected under SSH backend." /></p>
+</li>
+<li>
+<p>Under <strong>Sign-in</strong>, check the selected key. Polar SSH preselects a single eligible private P-384 key. If you have several, use <strong>Choose key…</strong>. If you need a new one, click <strong>Create key…</strong>. Keep <strong>Secure Enclave · Polar SSH private</strong> on macOS or <strong>TPM · Polar SSH private</strong> on Linux. Name the key. On Mac, leave authorization on automatic or select <strong>Require Touch ID</strong> if available. Click <strong>Create and use key</strong>.</p>
+<p><img src="images/station-private-key.png" alt="Create key on Mac with Secure Enclave and the recommended ECDSA P-384 key type." /></p>
+<p><em>Touch ID is unavailable on the Mac shown here. The key name helps you recognize the key later.</em></p>
+</li>
+<li>
+<p>Open <strong>Key details</strong> and click <strong>Copy public key</strong>. Ask your administrator to add this public key to your server account. If you already have access and permission to add a key, use <strong>Sign in &amp; install public key…</strong> when offered.</p>
+</li>
+<li>
+<p>Click <strong>Connect</strong>. Station retrieves the server’s fingerprint automatically. In <strong>Trust this SSH server?</strong>, compare the full SHA-256 fingerprint with one obtained independently from your administrator. If they match, click <strong>Trust and Connect</strong>. If they differ or you cannot verify the fingerprint, cancel.</p>
+</li>
+<li>
+<p>When the connection succeeds, Station saves the host and opens diagnostics. Leave <strong>Auto-connect on launch</strong> on to reconnect next time. Use Touch ID if prompted.</p>
+</li>
+</ol>
+<h2>What to check the first time</h2>
+<p>The key in <strong>Key details</strong> identifies you to the server. The fingerprint in <strong>Trust this SSH server?</strong> identifies the server to you. These two fingerprints belong to different keys.</p>
+<p>For a first connection, leave <strong>Advanced</strong> closed. If your administrator gave you a verified server fingerprint in advance, paste it into <strong>Expected server fingerprint (optional)</strong>. <strong>Test connection</strong> checks the draft without saving the host. Choose <strong>Connect</strong> to save it.</p>
+<h2>When the server fingerprint changes</h2>
+<p>Polar SSH blocks the connection. Confirm the new fingerprint independently, for example after a server rebuild. Open <strong>Remote hosts → your host → Edit SSH → Replace server fingerprint…</strong>. Check the old and new values, then choose <strong>Replace and Connect</strong>. Cancel keeps the original trust. OpenSSH manages its own known hosts separately.</p>
+<h2>If your computer is off, replaced or lost</h2>
+<ul>
+<li><strong>Powered off</strong> — The device cannot sign while it is off. Shutting down does not erase the key. After startup, unlock the device and authorize the connection if prompted.</li>
+<li><strong>Replacing a computer</strong> — Create a new key on the replacement device. Add its public key to every server and test a fresh connection before retiring the old key. A backup of Station settings alone cannot restore signing access.</li>
+<li><strong>Lost, stolen or damaged</strong> — Use your backup key or console access. Revoke the old public key on every server promptly and ask the administrator to close any active sessions. Losing the computer does not erase its key or guarantee that someone else cannot use it. If the hardware fails or the TPM is cleared, you may permanently lose access to that key.</li>
+</ul>
+<h2>Connection options</h2>
+<p>Polar SSH prefers a hybrid post-quantum key exchange when the server supports it. This protects the connection separately from the key you use to sign in.</p>
+<p>If <strong>Polar SSH private</strong> is unavailable or your server relies on your existing OpenSSH configuration, select <strong>OpenSSH</strong> under <strong>SSH backend</strong> and choose an authorized key. Test the connection and verify the server fingerprint as above.</p>
+<h2>Prove where commands run</h2>
+<p>Press <strong>Option-Command-J</strong>, select <strong>Shell</strong> and <strong>Observatory</strong>, and choose an existing remote folder. Follow any prompt to prepare tmux on that host. Open the session and run each command separately.</p>
+<pre><code class="language-sh">hostname
+pwd
+</code></pre>
+<p>Compare both results with the intended server and folder. A display name may differ from the system hostname. If you see your Mac’s hostname, check which pane and machine you selected.</p>
+<hr />
+<p><a href="claude-code.html">← Try Claude Code</a> · <a href="setup.html">All chapters</a> · <a href="dictate.html">Set up Dictate →</a></p>
+</main>
+</body>
+</html>
