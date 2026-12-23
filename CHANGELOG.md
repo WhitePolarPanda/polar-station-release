@@ -1,5 +1,9 @@
 # Release history
 
+## [0.3.0](https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.3.0) · 2026-12-23
+
+Keep an agent running in a hidden pane while you focus on another task. Use Columbus to find an earlier conversation and open it in the tab you’re working in. On Mac, close the window and pick up where you left off the next time you open it.
+
 ## [0.2.0](https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.2.0) · December 18, 2026
 
 Choose Codex profiles by host, sign in with FIDO2 security keys, resume SFTP transfers and select separate tools for voice transcription and editing.
