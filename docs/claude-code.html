@@ -1,28 +1,61 @@
 <!doctype html>
-<!-- Generated from the Markdown edition of this guide. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Try Claude Code (experimental)</title>
+  <title>Try Claude Code (experimental) · Polar Station</title>
   <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
 </head>
-<body>
-<main>
-<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 4 of 8</p>
-<h1>Try Claude Code (experimental)</h1>
-<p><strong>Polar Station’s Claude Code integration is experimental.</strong></p>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="Guide">
+      <a href="quick-start.html">Quick Start</a>
+      <a href="guide.html">Part 1 · One Mac</a>
+      <a href="across-computers.html">Part 2 · Multi-host</a>
+      <a href="setup.html" aria-current="page">Setup &amp; help</a>
+    </nav>
+    <a class="language" href="guide-zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html" aria-current="page">Try Claude Code (experimental)</a><a href="remote.html">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>Contents</summary><nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html" aria-current="page">Try Claude Code (experimental)</a><a href="remote.html">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</details>
+    <div class="part">Setup &amp; help &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>Try Claude Code (experimental)</h1>
+    <p><strong>Polar Station’s Claude Code integration is experimental.</strong></p>
 <p>Choose where Claude Code will run. Start with <a href="first-setup.html">This computer</a> or <a href="remote.html">connect a remote host</a> first. A local installation does not install Claude Code on the server.</p>
 <ol>
-<li>For this Mac, press <strong>Option-Command-0</strong> and find <strong>Claude Code</strong>. For a server, open <strong>Add Session</strong>, select the Claude agent and choose the remote machine. Check the machine name before installing anything.</li>
+<li>For this Mac, press <strong>⌘⌥0</strong> and find <strong>Claude Code</strong>. For a server, open <strong>Add Session</strong>, select the Claude agent and choose the remote machine. Check the machine name before installing anything.</li>
 <li>If offered, choose <strong>Install Claude</strong> and follow the instructions in the setup shell. Keep that pane open until setup exits. If installation is managed for you, ask the host administrator to provide Claude Code for your login.</li>
 <li>Choose <strong>Sign in to Claude</strong> when offered and complete sign-in for that machine. Return to diagnostics and refresh, or return to the session form and wait for its checks to finish.</li>
-<li>Open <strong>Add Session</strong> with <strong>Option-Command-J</strong>, change the type from Shell to Claude, and check the machine again. Choose <strong>New</strong>, select a project folder on that machine and choose <strong>New &amp; Open</strong>.</li>
+<li>Open <strong>Add Session</strong> with <strong>⌘⌥J</strong>, change the type from Shell to Claude, and check the machine again. Choose <strong>New</strong>, select a project folder on that machine and choose <strong>New &amp; Open</strong>.</li>
 <li>Ask <code>What is the current working directory? Do not change any files.</code> Check the reply against the folder you selected.</li>
 </ol>
 <p>If the app still offers installation, open a shell on the same machine and run <code>claude --version</code>. Check the account and executable location with the administrator before installing another copy.</p>
-<hr />
-<p><a href="codex.html">← Set up Codex</a> · <a href="setup.html">All chapters</a> · <a href="remote.html">Connect to a remote host →</a></p>
-</main>
+<p><a href="guide.html#get-a-second-opinion">Get a second opinion</a></p>
+
+    <footer><a href="index.html">Guide home</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="Previous image">←</button>
+    <button id="next" aria-label="Next image">→</button>
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
 </body>
 </html>

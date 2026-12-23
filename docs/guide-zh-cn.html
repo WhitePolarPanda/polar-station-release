@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>在一台 Mac 上使用 Polar Station · Polar Station</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#content">跳至正文</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="使用指南">
+      <a href="quick-start.html">快速入门（英文）</a>
+      <a href="guide-zh-cn.html" aria-current="page">单机教程</a>
+      <a href="across-computers.html">跨电脑（英文）</a>
+      <a href="setup.html">设置（英文）</a>
+    </nav>
+    <a class="language" href="guide.html" lang="en" hreflang="en">English</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav class="contents" aria-label="本页目录">
+  <h2>本页目录</h2>
+<a href="#认识主窗口">认识主窗口</a><a href="#第一次设置">第一次设置</a><a href="#请-codex-写一份野餐清单">请 Codex 写一份野餐清单</a><a href="#把清单和对话并排放">把清单和对话并排放</a><a href="#再请一位助手检查清单">再请一位助手检查清单</a><a href="#找回以前的对话">找回以前的对话</a><a href="#用标签页和工作区整理项目">用标签页和工作区整理项目</a><a href="#给助手发文件和消息">给助手发文件和消息</a><a href="#用语音输入和回听录音">用语音输入和回听录音</a><a href="#常用快捷键速查">常用快捷键速查</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>目录</summary><nav class="contents" aria-label="本页目录">
+  <h2>本页目录</h2>
+<a href="#认识主窗口">认识主窗口</a><a href="#第一次设置">第一次设置</a><a href="#请-codex-写一份野餐清单">请 Codex 写一份野餐清单</a><a href="#把清单和对话并排放">把清单和对话并排放</a><a href="#再请一位助手检查清单">再请一位助手检查清单</a><a href="#找回以前的对话">找回以前的对话</a><a href="#用标签页和工作区整理项目">用标签页和工作区整理项目</a><a href="#给助手发文件和消息">给助手发文件和消息</a><a href="#用语音输入和回听录音">用语音输入和回听录音</a><a href="#常用快捷键速查">常用快捷键速查</a></nav>
+</details>
+    <div class="part">单机教程 &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>在一台 Mac 上使用 Polar Station</h1>
+    <p>Polar Station 是一款桌面应用，可以把几段 AI 对话和终端放在同一个窗口里。你可以在左边请 AI 助手修改文件，在右边查看它刚改了什么。手上有几个项目时，还可以给每个项目单独留一页。</p>
+<p>第一次用，不妨从一件小事开始。请 AI 助手 Codex 写一份<strong>海边野餐清单</strong>，保存到 Mac 上，再请它加上集合时间。这个练习需要一个可以使用 Codex 的账号，不需要编程经验。</p>
+<p>如果你以前在这台 Mac 的终端里用过 Codex，可以在<a href="#%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%AE%BE%E7%BD%AE">完成设置</a>后直接<a href="#%E6%89%BE%E5%9B%9E%E4%BB%A5%E5%89%8D%E7%9A%84%E5%AF%B9%E8%AF%9D">找回以前的对话</a>。只想试试终端的话，先<a href="#%E6%A3%80%E6%9F%A5%E6%9C%AC%E6%9C%BA%E5%92%8C%E7%BB%88%E7%AB%AF">检查本机和终端</a>，然后就能<a href="#%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF">打开终端</a>。</p>
+<h2 id="认识主窗口">认识主窗口</h2>
+<p>对话多了，最容易忘的是上次聊到哪一页。打开 Polar Station，按住 <strong>Command（⌘）和 Option（⌥）</strong>，再按 <strong>S</strong>，就能在 <strong>Layout</strong> 里看到各页的排列。后面把这个按法写成 <strong>⌘⌥S</strong>。</p>
+<p><a class="shot" href="images/overview.webp" aria-haspopup="dialog"><img src="images/thumbs/overview.webp" alt="示例工作区 Picnic Guide 里有两个标签页。Beach Picnic 里有两个终端和一段 Codex 对话，Upgrade Past 里有两个终端。" loading="lazy" decoding="async" width="367" height="570"><span>查看原图 ↗</span></a></p>
+<p>先看图里从大到小的三层。</p>
+<ul>
+<li><strong>工作区（Workspace）</strong> 叫 <strong>Picnic Guide</strong>，名字在左上角。它装着一组常常会一起用到的标签页。</li>
+<li><strong>标签页（Tab）</strong> 可以按项目分。这里有 <strong>Beach Picnic</strong> 和 <strong>Upgrade Past</strong> 两页。切到另一页，再切回来，原来的排列还在。</li>
+<li><strong>窗格（Pane）</strong> 是每一页里的小块。图中 <strong>Beach Picnic</strong> 里的 1 号和 2 号是可以输入命令的终端，3 号是和 AI 助手 Codex 的对话。</li>
+</ul>
+<p>点一个窗格，再看窗口底部输入栏的左边。图里显示 <strong>3</strong> 和 <strong>Picnic planner</strong>，下一条消息就会发到这段对话里。</p>
+<p><a class="shot" href="images/input-name.webp" aria-haspopup="dialog"><img src="images/input-name.webp" alt="底栏显示当前选中的是第 3 个窗格 Picnic planner。" loading="lazy" decoding="async" width="287" height="40"><span>查看原图 ↗</span></a></p>
+<p>第一次打开时只有一张空白页也很正常。接下来先开一段对话，再加一个终端。</p>
+<h2 id="第一次设置">第一次设置</h2>
+<p>还没安装的话，先按 <a href="install.html">Mac 安装说明（英文）</a>安装 Polar Station，再从「应用程序」打开它。</p>
+<p>如果已经看到 <strong>Main</strong>，可以直接用。想把练习和日常工作分开，按 <strong>⌘⌥A</strong>。如果看到 <strong>Open Workspace</strong>，点 <strong>New Workspace…</strong>。输入 <code>Picnic Guide</code>，点 <strong>Create</strong>。</p>
+<p><a class="shot" href="images/workspace.webp" aria-haspopup="dialog"><img src="images/workspace.webp" alt="新建工作区，名称是 Picnic Guide，右下角是 Create。" loading="lazy" decoding="async" width="269" height="162"><span>查看原图 ↗</span></a></p>
+<p>打开 <strong>Layout</strong>，新工作区里的第一张标签页叫 <strong>Main</strong>。先让它空着。</p>
+<p><a class="shot" href="images/empty-tab.webp" aria-haspopup="dialog"><img src="images/empty-tab.webp" alt="Main 里显示 Add a Session to this Tab，等待添加第一个会话。" loading="lazy" decoding="async" width="367" height="340"><span>查看原图 ↗</span></a></p>
+<h3 id="检查本机和终端">检查本机和终端</h3>
+<p>按 <strong>⌘⌥0</strong> 打开设置。已经在 <strong>Setup &amp; diagnostics</strong> 的话，选 <strong>This computer</strong>（这台电脑）。如果回到上次看的其他页面，点左上角的返回按钮，回到 <strong>Settings</strong>，再点 <strong>Setup &amp; diagnostics</strong>。</p>
+<p><a class="shot" href="images/settings.webp" aria-haspopup="dialog"><img src="images/settings.webp" alt="设置列表第一项是 Setup &amp; diagnostics。" loading="lazy" decoding="async" width="367" height="492"><span>查看原图 ↗</span></a></p>
+<ol>
+<li><strong>Station Host</strong> 负责在 Mac 上管理会话。显示 <strong>Connected</strong> 就可以继续。如果一直没连上，点 <strong>Retry connection</strong>。</li>
+<li><strong>Terminal</strong> 下的 <strong>tmux</strong> 用来管理终端。看到 <strong>Needs setup</strong> 时，点旁边的 <strong>Setup</strong>，先看它提示你做什么。</li>
+</ol>
+<p><a class="shot" href="images/connection.webp" aria-haspopup="dialog"><img src="images/connection.webp" alt="本机已连接，tmux 旁显示 Needs setup 和 Setup。" loading="lazy" decoding="async" width="367" height="270"><span>查看原图 ↗</span></a></p>
+<p>如果弹出 <strong>Tool Setup</strong> 窗格，按里面的提示完成安装。中途退出后，可以回到 <strong>Local Diagnostics</strong> 重新开始。</p>
+<p>已经安装过 tmux，也可能遇到升级提示。比如下面这一步，输入 <code>Y</code> 是确认升级，输入 <code>n</code> 是暂不升级。如果还有工作在运行，可以先选 <code>n</code>，等方便时再处理。</p>
+<p><a class="shot" href="images/tmux.webp" aria-haspopup="dialog"><img src="images/thumbs/tmux.webp" alt="终端显示现有版本，并询问是否升级 tmux。" loading="lazy" decoding="async" width="730" height="153"><span>查看原图 ↗</span></a></p>
+<p>完成后点 <strong>Local Diagnostics</strong> 右侧的刷新箭头。只想用终端的话，按 <strong>⌘⌥0</strong> 关掉设置，直接<a href="#%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF">打开终端</a>。</p>
+<h3 id="连接-codex">连接 Codex</h3>
+<p>继续往下找 <strong>Codex</strong>。已经有绿勾的行可以跳过。</p>
+<ol>
+<li><strong>CLI</strong> 是安装在 Mac 上的 Codex 工具。如果还没有，点安装按钮，按提示操作。安装完成后，才能看到更多选项。</li>
+<li><strong>Account</strong> 要显示 <strong>Signed in</strong>。如果还没登录，点 <strong>Sign in to Codex</strong>，在浏览器里登录，再回来刷新。</li>
+<li><strong>App Server</strong> 负责把 Polar Station 和 Codex 连起来。如果显示不可用，点 <strong>Set up App Server</strong>。</li>
+</ol>
+<p><a class="shot" href="images/codex-setup.webp" aria-haspopup="dialog"><img src="images/codex-setup.webp" alt="Codex 的三行依次显示 Installed、Signed in 和 Connected。" loading="lazy" decoding="async" width="354" height="160"><span>查看原图 ↗</span></a></p>
+<p>看到这三个绿勾，按 <strong>⌘⌥0</strong> 收起设置。</p>
+<h2 id="请-codex-写一份野餐清单">请 Codex 写一份野餐清单</h2>
+<h3 id="新建对话选好工作文件夹">新建对话，选好工作文件夹</h3>
+<p>在 Mac 桌面的空白处点右键，选「新建文件夹」，取名为 <strong>Beach Picnic</strong>。先让它空着，待会儿就能一眼看出 Codex 往里面放了什么。</p>
+<p>回到 Polar Station，按 <strong>⌘⌥K</strong>。你会看到 <strong>Add Session</strong>（添加会话）。在 Polar Station 里，一段对话是一个会话，单独打开的终端也是一个会话。</p>
+<ol>
+<li>左上角选 <strong>Codex</strong>，右上角选 <strong>New</strong>（新建）。<strong>Host</strong> 指的是在哪台电脑上工作，这里选 <strong>This computer</strong>。</li>
+<li>在 <strong>Session name</strong> 里填 <strong>Picnic planner</strong>。这个名字显示在 Polar Station 里，方便你认出这段对话。</li>
+<li>在 <strong>Working directory</strong>（工作文件夹）旁点 <strong>Browse…</strong>。点 <strong>Home</strong>，再点 <strong>Desktop</strong> 右边的箭头进入桌面。</li>
+<li>找到 <strong>Beach Picnic</strong>，这次点<strong>文件夹名称</strong>来选中它。选好后，检查 <strong>Working directory</strong> 里的地址，末尾应该是 <code>/Desktop/Beach Picnic</code>。</li>
+</ol>
+<p><a class="shot" href="images/folder.webp" aria-haspopup="dialog"><img src="images/thumbs/folder.webp" alt="点文件夹名称选中 Beach Picnic。右边的箭头可以进入该文件夹。" loading="lazy" decoding="async" width="736" height="177"><span>查看原图 ↗</span></a></p>
+<p>截图用的是临时示例目录，你看到的路径开头会不一样。确认末尾是刚才选的文件夹，点右下角的 <strong>New &amp; Open</strong>。</p>
+<p><a class="shot" href="images/codex.webp" aria-haspopup="dialog"><img src="images/thumbs/codex.webp" alt="新建 Codex 对话，名称是 Picnic planner，工作文件夹为 Beach Picnic。" loading="lazy" decoding="async" width="736" height="456"><span>查看原图 ↗</span></a></p>
+<p>如果终端里出现 <strong>YOLO mode</strong>，Codex 可能会直接改动文件。处理重要文件前，先核对当前权限。</p>
+<h3 id="发出第一条消息">发出第一条消息</h3>
+<p>点一下 <strong>Picnic planner</strong> 窗格。把下面这段话复制到窗口底部的输入框。图里用英文演示，你也可以直接用中文。</p>
+<blockquote class="prompt">
+<p>请列出两个人去海边野餐要带的六样东西，保存为当前文件夹里的 picnic.txt。</p>
+</blockquote>
+<p><a class="shot" href="images/write.webp" aria-haspopup="dialog"><img src="images/thumbs/write.webp" alt="输入栏里写好了请 Codex 制作清单的消息，还没发送。" loading="lazy" decoding="async" width="736" height="38"><span>查看原图 ↗</span></a></p>
+<p>看一眼左边的名字，确认是 <strong>Picnic planner</strong>，再点右边的 <strong>Send</strong>。</p>
+<p>如果 Codex 询问能否创建文件，先核对它准备写入的位置和文件名，再决定是否允许。</p>
+<p>等 Codex 回复后，在访达里打开桌面上的 <strong>Beach Picnic</strong>，双击新出现的 <code>picnic.txt</code> 就能读到清单。如果回复里有一串以 <code>picnic.txt</code> 结尾的地址，那就是文件路径。按住 <strong>Command</strong> 点它也能打开文件。</p>
+<p>如果只收到文字回复，文件夹里却是空的，可以接着问「请确认你把清单存到了哪个文件夹。如果还没保存，请现在保存，并把完整路径发给我」。</p>
+<h2 id="把清单和对话并排放">把清单和对话并排放</h2>
+<p>刚才看文件要从 Polar Station 切到另一个应用。如果你想一边看清单一边提修改意见，可以在原来的对话旁边开一个终端。下面只用几条查看文件的命令，你可以直接照着输入。</p>
+<h3 id="打开终端">打开终端</h3>
+<ol>
+<li>在 Polar Station 当前的标签页按 <strong>⌘⌥J</strong>。确认 <strong>Add Session</strong> 左上角选的是 <strong>Shell</strong>（普通终端），<strong>Host</strong> 选的是 <strong>This computer</strong>。</li>
+<li>在 <strong>Session name</strong> 里给终端起个名字，比如 <strong>Read the list</strong>。</li>
+<li>在 <strong>Working directory</strong>（工作文件夹）旁点 <strong>Browse…</strong>。点 <strong>Home</strong>，再点 <strong>Desktop</strong> 右边的箭头，点 <strong>Beach Picnic</strong> 选中这个文件夹。如果你只想试试终端，点一个熟悉的文件夹名称就行。</li>
+<li>点 <strong>New &amp; Open</strong>。看到终端里出现提示符（通常是 <code>%</code> 或 <code>$</code>），就可以输入命令了。</li>
+</ol>
+<p><a class="shot" href="images/shell.webp" aria-haspopup="dialog"><img src="images/thumbs/shell.webp" alt="新建 Shell，名字是 Read the list，工作文件夹仍为 Beach Picnic。" loading="lazy" decoding="async" width="736" height="136"><span>查看原图 ↗</span></a></p>
+<p>如果右上方显示 <strong>tmux · Needs setup</strong>，旁边的 <strong>Setup</strong> 可以带你回到<a href="#%E6%A3%80%E6%9F%A5%E6%9C%AC%E6%9C%BA%E5%92%8C%E7%BB%88%E7%AB%AF">终端检查</a>。</p>
+<p>如果保留着刚才的对话，现在同一页里就有了两个窗格。试着来回点一下，看看底部的名字怎样变化。</p>
+<table>
+<thead>
+<tr>
+<th>Picnic planner · Codex</th>
+<th>Read the list · Shell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用中文告诉助手想改什么，比如「加一个垃圾袋」。</td>
+<td>输入命令让电脑做一件具体的事，比如用 <code>ls</code> 列出文件名。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="看看文件里写了什么">看看文件里写了什么</h3>
+<p>点 <strong>Read the list</strong> 窗格，切换到英文输入法，在终端里依次输入下面的命令。每输完一条就按一次回车，等结果出来再输下一条。<strong>只试终端的话，做到第二步就可以了。</strong></p>
+<ol>
+<li>输入 <code>pwd</code>。终端会显示当前文件夹的位置，看看末尾是不是刚才选的文件夹名。</li>
+<li>输入 <code>ls</code>（小写字母 L 和 S）。终端会列出里面的文件和文件夹。跟着做清单的话，这里就能看到 <code>picnic.txt</code>。</li>
+<li>输入 <code>cat picnic.txt</code>（中间有一个空格）。刚才在访达里打开的那份清单，现在就能在这个窗格里读到。</li>
+</ol>
+<p><a class="shot" href="images/read.webp" aria-haspopup="dialog"><img src="images/read.webp" alt="真实终端依次显示所在文件夹、文件名和示例清单。你收到的内容可能不同。" loading="lazy" decoding="async" width="544" height="235"><span>查看原图 ↗</span></a></p>
+<p>如果第三步出现 <code>No such file or directory</code>，把第一步显示的位置和 Codex 回复里的路径比一比，检查两个窗格选的是不是同一个文件夹。</p>
+<h3 id="改一次再看一次">改一次，再看一次</h3>
+<p>点回 <strong>Picnic planner</strong>，确认底部显示的是这段对话的名字，再发送下面这句话。</p>
+<blockquote class="prompt">
+<p>集合时间定在早上九点。请在 picnic.txt 最上面加一行「09:00 在公交站集合」，保留原来的六样东西。</p>
+</blockquote>
+<p><a class="shot" href="images/change.webp" aria-haspopup="dialog"><img src="images/thumbs/change.webp" alt="第二条草稿让 Codex 在清单前加上早上九点的集合时间，并保留原来的六样东西。" loading="lazy" decoding="async" width="736" height="38"><span>查看原图 ↗</span></a></p>
+<p>等 Codex 说改好了，点回 <strong>Read the list</strong>，再输入一次 <code>cat picnic.txt</code> 并按回车。终端会再读一遍文件，<strong>新清单的第一行应该是「09:00 在公交站集合」</strong>。如果往上翻，还会看到上一次读出的旧清单。</p>
+<p><strong>第一份清单做好了。</strong> 接下来可以按需要选读。</p>
+<ul>
+<li>想听听不同意见，可以<a href="#%E5%86%8D%E8%AF%B7%E4%B8%80%E4%BD%8D%E5%8A%A9%E6%89%8B%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95">再请一位助手检查清单</a>。</li>
+<li>手上的对话多了，可以<a href="#%E6%89%BE%E5%9B%9E%E4%BB%A5%E5%89%8D%E7%9A%84%E5%AF%B9%E8%AF%9D">找回以前的对话</a>，把常用的对话<a href="#%E7%94%A8%E6%A0%87%E7%AD%BE%E9%A1%B5%E5%92%8C%E5%B7%A5%E4%BD%9C%E5%8C%BA%E6%95%B4%E7%90%86%E9%A1%B9%E7%9B%AE">按项目分组</a>。</li>
+<li>经常要处理文档，可以直接<a href="#%E7%BB%99%E5%8A%A9%E6%89%8B%E5%8F%91%E6%96%87%E4%BB%B6%E5%92%8C%E6%B6%88%E6%81%AF">给助手发文件和消息</a>，也可以<a href="#%E7%94%A8%E8%AF%AD%E9%9F%B3%E8%BE%93%E5%85%A5%E5%92%8C%E5%9B%9E%E5%90%AC%E5%BD%95%E9%9F%B3">用语音输入</a>。</li>
+<li>忘记按哪个键时，翻到<a href="#%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE%E9%80%9F%E6%9F%A5">常用快捷键速查</a>。</li>
+</ul>
+<h2 id="再请一位助手检查清单">再请一位助手检查清单</h2>
+<p>天气预报说下午可能有阵雨，清单要不要调整？试试在同一页另开一段对话，听听第二位助手的建议。</p>
+<p>这次仍然可以用 Codex。按 <strong>⌘⌥K</strong>，直接跳到<a href="#%E8%AE%A9%E6%96%B0%E5%AF%B9%E8%AF%9D%E8%AF%BB%E5%88%B0%E5%90%8C%E4%B8%80%E4%BB%BD%E6%96%87%E4%BB%B6">让新对话读到同一份文件</a>。如果想换 Claude Code 来检查，先做下面三步。</p>
+<h3 id="想试试-claude-code">想试试 Claude Code</h3>
+<p>你需要能使用 Claude Code 的账号。</p>
+<ol>
+<li>按 <strong>⌘⌥0</strong>，进入 <strong>Setup &amp; diagnostics</strong>，在 <strong>This computer</strong> 下找到 <strong>Claude Code</strong>。如果还没装，点安装按钮，按提示完成安装。</li>
+<li>如果看到 <strong>Sign in to Claude</strong>，点它登录。回来刷新，确认已登录后按 <strong>⌘⌥0</strong> 收起设置。</li>
+<li>按 <strong>⌘⌥J</strong>，点 <strong>Add Session</strong> 旁的 <strong>Shell</strong>，改选 <strong>Claude</strong>。选择 <strong>This computer</strong> 和 <strong>New</strong>。</li>
+</ol>
+<p><a class="shot" href="images/claude-setup.webp" aria-haspopup="dialog"><img src="images/claude-setup.webp" alt="Claude Code 已安装，账号已登录。" loading="lazy" decoding="async" width="354" height="95"><span>查看原图 ↗</span></a></p>
+<h3 id="让新对话读到同一份文件">让新对话读到同一份文件</h3>
+<p>给新会话起名 <strong>Check the list</strong>。在 <strong>Working directory</strong> 里选刚才的 <strong>Beach Picnic</strong> 文件夹，点 <strong>New &amp; Open</strong>。两段对话能读到同一份文件，但聊天记录是分开的。在新窗格里把出行安排和文件名一起告诉助手。</p>
+<p><a class="shot" href="images/claude.webp" aria-haspopup="dialog"><img src="images/thumbs/claude.webp" alt="选择 Claude，给新会话取名 Check the list，选中同一个工作文件夹。" loading="lazy" decoding="async" width="736" height="141"><span>查看原图 ↗</span></a></p>
+<blockquote class="prompt">
+<p>请读一下 picnic.txt。两个人坐公交去海边野餐，下午可能有阵雨。清单上最值得换掉或补上的两样东西是什么？先给建议，不要改文件。</p>
+</blockquote>
+<p>看到建议后，挑一条你觉得有用的，点回 <strong>Picnic planner</strong>，告诉 Codex 具体要改什么。让一位助手提意见，另一位负责修改，就能避免同时改动同一个文件。</p>
+<h3 id="放大一个窗格看长回复">放大一个窗格看长回复</h3>
+<p>点一下想仔细看的回复，按 <strong>⌘⌥M</strong> 切换布局。还记得开头那张图吗？原本在右下角的 <strong>Picnic planner</strong> 现在放大到了左侧。</p>
+<ul>
+<li><strong>Focus（专注）</strong> 把选中的窗格放大到左边，其他窗格缩小排在右边。</li>
+<li><strong>Monitor（总览）</strong> 把所有窗格平铺开，方便对照。拖动窗格之间的分隔线，还能调整宽度。</li>
+</ul>
+<p><a class="shot" href="images/focus.webp" aria-haspopup="dialog"><img src="images/focus.webp" alt="专注布局里，3 号窗格 Picnic planner 占据左侧，两个终端在右侧上下排列。" loading="lazy" decoding="async" width="367" height="358"><span>查看原图 ↗</span></a></p>
+<p>在专注布局里，按住 <strong>⌘⌥</strong> 看看窗格上的编号。假如 <strong>Read the list</strong> 是 2，再按 <strong>2</strong>，它就会换到左边。也可以用 <strong>⌘⌥↑</strong> 和 <strong>⌘⌥↓</strong> 依次切换。再按 <strong>⌘⌥M</strong> 回到总览，原来的排列顺序还在。</p>
+<h2 id="找回以前的对话">找回以前的对话</h2>
+<p>记得上次聊过下雨怎么办，却忘了在哪一页？认得标题，可以从 <strong>Resume</strong> 里找。只记得当时在做什么，可以<a href="#%E5%8F%AA%E8%AE%B0%E5%BE%97%E5%BD%93%E6%97%B6%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88%E7%94%A8%E5%85%B3%E9%94%AE%E8%AF%8D%E6%90%9C">用 Columbus 搜索</a>。</p>
+<h3 id="认得标题直接从列表里选">认得标题，直接从列表里选</h3>
+<p>按 <strong>⌘⌥L</strong>，在 <strong>Add Session</strong> 里确认选中了 <strong>Codex</strong> 和 <strong>Resume</strong>。<strong>Host</strong> 选 <strong>This computer</strong>。以前在这台 Mac 的终端里用 Codex 聊过的对话，也可以从这里接着聊。</p>
+<p>在左侧 <strong>Search conversations</strong> 里输入标题的一部分。比如输入 <code>picnic</code>，就能找到图里的两段对话。点 <strong>Beach picnic rain plan</strong>，看右边的 <strong>Conversation</strong>。</p>
+<p><a class="shot" href="images/resume.webp" aria-haspopup="dialog"><img src="images/thumbs/resume.webp" alt="搜索 picnic 后，左侧出现两段对话。第一段 Beach picnic rain plan 已选中，右侧显示它的详情。" loading="lazy" decoding="async" width="736" height="177"><span>查看原图 ↗</span></a></p>
+<p>往下滚动右边的内容，就能读到之前的问答。看到「找个地方避雨」「带伞」这几条建议，就知道找对了。勾选这一条，确认底部显示 <strong>1 selected</strong>，点 <strong>Resume &amp; Open</strong> 继续聊。</p>
+<p><a class="shot" href="images/resume-preview.webp" aria-haspopup="dialog"><img src="images/resume-preview.webp" alt="右侧是 Codex 的三条雨天建议，下方显示 1 selected 和 Resume &amp; Open。" loading="lazy" decoding="async" width="452" height="280"><span>查看原图 ↗</span></a></p>
+<p>两段都想打开？把两条都勾上，按钮就会变成 <strong>Open 2 sessions</strong>。如果以前把对话归档了，试试 <strong>Filters</strong> → <strong>Archived</strong>。</p>
+<p><a class="shot" href="images/resume-multi.webp" aria-haspopup="dialog"><img src="images/resume-multi.webp" alt="勾选两条对话后，右下角的按钮变成 Open 2 sessions。" loading="lazy" decoding="async" width="309" height="48"><span>查看原图 ↗</span></a></p>
+<h3 id="只记得当时在做什么用关键词搜">只记得当时在做什么，用关键词搜</h3>
+<p>按 <strong>⌘⌥/</strong>（最后一个键是斜杠），或点侧边栏底部的放大镜，打开 <strong>Columbus</strong>。只要记得聊过的一个细节，就可以试着找回那次对话。</p>
+<p><a class="shot" href="images/search-button.webp" aria-haspopup="dialog"><img src="images/search-button.webp" alt="侧边栏底部的放大镜在布局和设置之间。" loading="lazy" decoding="async" width="367" height="52"><span>查看原图 ↗</span></a></p>
+<p>在 <strong>Search Sessions</strong> 里输入 <code>beach picnic</code>，按回车。记不清原话，也可以描述当时做的事。等它看完可能相关的对话，结果就会列出来。</p>
+<p><a class="shot" href="images/columbus.webp" aria-haspopup="dialog"><img src="images/columbus.webp" alt="搜索框里填入了 beach picnic，右侧是 Search 按钮。" loading="lazy" decoding="async" width="367" height="265"><span>查看原图 ↗</span></a></p>
+<p><strong>单击标题，先看预览。</strong> 图里有两条结果。点第一条，右侧能看到下雨怎么办。点第二条，就能对照打包清单。看完以后，右键点当前高亮的标题，选 <strong>Close preview</strong> 就能回到原来的窗格。</p>
+<p><a class="shot" href="images/columbus-preview.webp" aria-haspopup="dialog"><img src="images/thumbs/columbus-preview.webp" alt="左侧两条结果都打了勾，当前高亮的是雨天计划，右侧显示对话里的三条建议。" loading="lazy" decoding="async" width="736" height="320"><span>查看原图 ↗</span></a></p>
+<p><strong>开新标签页前，先看底部的数量。</strong> 图里的两条结果一开始就都打了勾。点击标题只会切换预览，勾选数量不会变。假如只想看清单，先取消雨天计划前面的勾，看到 <strong>1 selected</strong> 再点 <strong>Open in new tab</strong>。</p>
+<p><a class="shot" href="images/columbus-one.webp" aria-haspopup="dialog"><img src="images/columbus-one.webp" alt="底栏显示 1 selected，只会在新标签页打开一段对话。" loading="lazy" decoding="async" width="367" height="55"><span>查看原图 ↗</span></a></p>
+<p>想在当前页接着聊，直接双击标题。结果太多时，在 <strong>Refine</strong> 里再加个细节，比如 <code>rain</code>。如果出现 <strong>Review more</strong>，点它可以再看一批。</p>
+<h3 id="把有用的结果留到下次">把有用的结果留到下次</h3>
+<p>野餐清单和雨天计划即使放在不同标签页，也可以一起收藏。回到 <strong>Search</strong>，勾选这两条，确认底部是 <strong>2 selected</strong>，点 <strong>Save…</strong>。</p>
+<p><a class="shot" href="images/columbus-save.webp" aria-haspopup="dialog"><img src="images/columbus-save.webp" alt="勾选两条后，底部显示 2 selected，旁边是 Save 和 Open in new tab。" loading="lazy" decoding="async" width="367" height="55"><span>查看原图 ↗</span></a></p>
+<p>在 <strong>Result name</strong> 里填一个下次容易认出来的名字，比如 <code>Beach picnic for two</code>。如果 <strong>Classification tree</strong> 里已经有建议的分类名，可以直接沿用。空着的话，填一个合适的分类。核对 <strong>Sessions in this topic</strong> 下的两个标题，再点右下角的 <strong>Save</strong>。</p>
+<p><a class="shot" href="images/saved-form.webp" aria-haspopup="dialog"><img src="images/thumbs/saved-form.webp" alt="保存时填写的名称是 Beach picnic for two。自动建议的分类是 Beach picnic planning，两段对话都已勾选。" loading="lazy" decoding="async" width="736" height="337"><span>查看原图 ↗</span></a></p>
+<p>下次打开 <strong>Columbus</strong>，选 <strong>Saved results</strong>，点 <strong>Beach picnic for two</strong> 就能找到这一组。原来的对话仍在各自的标签页里。后来新聊的内容不会自动加入。</p>
+<p><a class="shot" href="images/saved-results.webp" aria-haspopup="dialog"><img src="images/saved-results.webp" alt="Saved results 中的 Beach picnic for two 下方写着 2 sessions。" loading="lazy" decoding="async" width="367" height="159"><span>查看原图 ↗</span></a></p>
+<h3 id="以前聊过却搜不到怎么办">以前聊过却搜不到怎么办</h3>
+<p>如果在 <strong>Resume</strong> 里看得到，<strong>Columbus</strong> 却搜不到，可能是这段记录还没纳入搜索。点 <strong>Scan history…</strong>，勾选本机的 Codex 来源。</p>
+<ul>
+<li><strong>Incremental</strong> 只更新以前扫描过的会话。没扫过的会跳过。</li>
+<li><strong>Full history</strong> 会读取所选来源里以前输入的消息，包括已关闭的会话。第一次扫描可以选这一项。</li>
+</ul>
+<p><a class="shot" href="images/scan.webp" aria-haspopup="dialog"><img src="images/scan.webp" alt="扫描窗口中勾选了本机 Codex，模式是 Full history，右下角是 Start full scan。" loading="lazy" decoding="async" width="530" height="420"><span>查看原图 ↗</span></a></p>
+<p>确定要把这些旧消息纳入搜索，再点 <strong>Start full scan</strong>。完成后点 <strong>Close</strong>，重新搜一次。</p>
+<h2 id="用标签页和工作区整理项目">用标签页和工作区整理项目</h2>
+<p>搜索能帮你找回以前的对话。每天都要用的几个窗格，可以直接放在手边。</p>
+<p>比如 <strong>Picnic planner</strong> 和 <strong>Read the list</strong> 适合并排放在一页，跟旅行无关的事情可以另开一页。切换标签页时，页里的窗格和布局会一起切换。</p>
+<h3 id="给现在这一页起个名字">给现在这一页起个名字</h3>
+<ol>
+<li>侧边栏收起时按 <strong>⌘⌥S</strong>，打开 <strong>Layout</strong>（布局）。这里能看到每个标签页里放了哪些窗格。</li>
+<li>找到 <strong>Picnic planner</strong> 和 <strong>Read the list</strong> 所在的那一页。点<strong>标签页名称旁</strong>的 <strong>⋯</strong>，选 <strong>Rename…</strong>，把这一页改名为 <strong>Beach Picnic</strong>。</li>
+</ol>
+<p>以后切回 <strong>Beach Picnic</strong>，相关的对话和终端就在一起。这里改的是标签页的名字，访达里的文件夹名不会跟着变。</p>
+<p><a class="shot" href="images/layout.webp" aria-haspopup="dialog"><img src="images/layout.webp" alt="在 Main 这一页的菜单里，Rename 在 Delete Tab 上方。图中用两个终端示范。" loading="lazy" decoding="async" width="432" height="341"><span>查看原图 ↗</span></a></p>
+<p><a class="shot" href="images/rename.webp" aria-haspopup="dialog"><img src="images/rename.webp" alt="把 Main 改成 Beach Picnic，点 Rename。" loading="lazy" decoding="async" width="260" height="136"><span>查看原图 ↗</span></a></p>
+<h3 id="把几个小项目放在一页里">把几个小项目放在一页里</h3>
+<p>有些事情刚开始做时，还不知道以后会花多少时间。比如你有几个以前做了一半、或是做完了还不太满意的小软件，最近想捡起来改一改。可以先把它们放在同一页，取名 <code>Upgrade Past</code>。每个窗格里有一位助手，各自负责一个软件。</p>
+<p>在 <strong>Layout</strong> 里点侧边栏顶部的 <strong>＋</strong>，输入 <code>Upgrade Past</code>，点 <strong>Add</strong>。新标签页会自动选中。</p>
+<p><a class="shot" href="images/add-tab.webp" aria-haspopup="dialog"><img src="images/add-tab.webp" alt="在 Add Tab 里输入 Upgrade Past。" loading="lazy" decoding="async" width="260" height="178"><span>查看原图 ↗</span></a></p>
+<p>按 <strong>⌘⌥K</strong> 新开 Codex 对话。可以直接用软件名来给会话起名，比如记账本叫 <strong>Budget</strong>，相册叫 <strong>Photos</strong>。图里用两个终端演示这种分工。</p>
+<p><a class="shot" href="images/projects.webp" aria-haspopup="dialog"><img src="images/projects.webp" alt="Upgrade Past 里的两个窗格分别是 Budget 和 Photos。" loading="lazy" decoding="async" width="351" height="240"><span>查看原图 ↗</span></a></p>
+<p>已经有现成的会话？打开 <strong>Layout</strong> 后再按一次 <strong>⌘⌥S</strong>，进入 <strong>Sessions</strong>。先看 <strong>Target Tab</strong> 选的是哪一页，再搜名字，点会话旁的 <strong>＋</strong>。如果出现恢复窗口，确认后点 <strong>Resume &amp; Open</strong>。以后想改名，可以右键点会话，选 <strong>Rename…</strong> 或 <strong>Rename Session</strong>。</p>
+<p><a class="shot" href="images/sessions.webp" aria-haspopup="dialog"><img src="images/sessions.webp" alt="搜索 list 找到三个会话，右侧的加号可以把它们加入选中的 Main 标签页。" loading="lazy" decoding="async" width="367" height="430"><span>查看原图 ↗</span></a></p>
+<p>等到记账本既要加报表，又要改分类，一个窗格不够用了，就在 <strong>Layout</strong> 新建「记账本」标签页，直接把 <code>Upgrade Past</code> 里的记账本窗格<strong>拖到新标签页上</strong>。对话会跟着过去，不用从头再讲一遍。两个已有的标签页之间也可以这样拖动。</p>
+<p>如果每次给新项目开 Codex 对话都要重选同样的设置，可以把它们存成模板。按 <strong>⌘⌥K</strong>，选好模型和选项，点 <strong>Save as template…</strong>，起名后点 <strong>Save Template</strong>。下次新建对话时，点 <strong>Templates</strong> 就能选回这套设置。</p>
+<h3 id="今天用不到先收起来">今天用不到，先收起来</h3>
+<p>在 <strong>Layout</strong> 里点标签页名称旁带向下箭头的托盘 <strong>Move to Folded</strong>，就能把整页收起来。想找回来，展开 <strong>Folded</strong>，点那一页旁带向上箭头的托盘 <strong>Restore Tab</strong>。至少要留一页展开。</p>
+<p><a class="shot" href="images/folded.webp" aria-haspopup="dialog"><img src="images/thumbs/folded.webp" alt="展开 Folded，可以看到 Upgrade Past 和原来的两个窗格。点向上的托盘箭头就能恢复。" loading="lazy" decoding="async" width="367" height="605"><span>查看原图 ↗</span></a></p>
+<h3 id="隐藏一个窗格或调整顺序">隐藏一个窗格或调整顺序</h3>
+<p>点输入栏左端的窗格编号。菜单里，每个名字右边都有一只<strong>眼睛</strong>，点它能暂时隐藏这个窗格。旁边的<strong>上下箭头</strong>可以调整顺序。如果只想切换窗格，直接点名字就好。</p>
+<p><a class="shot" href="images/pane-menu.webp" aria-haspopup="dialog"><img src="images/pane-menu.webp" alt="窗格菜单里列出 Packing list、Read the list 和 Picnic planner，每个名字旁都有眼睛和上下箭头。" loading="lazy" decoding="async" width="486" height="133"><span>查看原图 ↗</span></a></p>
+<p>比如先把 <strong>Packing list</strong> 藏起来，就只剩下清单和 Codex 对话左右并排。打开 <strong>Layout</strong>，标签页上会显示 <strong>2 / 3</strong>。要恢复，点 <strong>Hidden</strong> 一行最右边带斜线的眼睛。至少要留一个窗格可见。</p>
+<p><a class="shot" href="images/hidden-pane.webp" aria-haspopup="dialog"><img src="images/hidden-pane.webp" alt="页面里有两个可见窗格，Packing list 在下方的 Hidden 一行。" loading="lazy" decoding="async" width="367" height="356"><span>查看原图 ↗</span></a></p>
+<p>如果想把会话从这一页移走，在 <strong>Sessions</strong> 里点会话旁的 <strong>−</strong>，要加回来就点 <strong>＋</strong>。如果列表没有更新，按 <strong>⌘⌥U</strong> 刷新。<strong>End Session…</strong> 会停止正在运行的会话。</p>
+<h3 id="下班回家换一组标签页">下班回家，换一组标签页</h3>
+<p>如果你每天都在折叠同样的几页，可以把经常一起用的标签页放进同一个<strong>工作区（Workspace）</strong>。比如白天用「工作」，晚上切到「生活」，就能看到 <strong>Beach Picnic</strong> 和 <code>Upgrade Past</code>。</p>
+<ol>
+<li>如果你想试试这种分法，按 <strong>⌘⌥R</strong> 把当前工作区改名为「生活」。按 <strong>⌘⌥A</strong>，输入「工作」，点 <strong>Create</strong>。新工作区会从一张空白标签页开始。</li>
+<li>要回到「生活」，打开 <strong>Layout</strong>，点顶部的工作区名称，选「生活」。看到预览后点 <strong>Switch Here</strong>。如果它已经在另一个窗口里打开，点 <strong>Go to Existing Window</strong>。</li>
+<li>如果还有一页工作项目留在「生活」里，右键点它的标签，选 <strong>Move to Workspace…</strong>，选择「工作」，点 <strong>Move</strong>。整页的窗格会一起移过去。</li>
+</ol>
+<p><a class="shot" href="images/workspace-name.webp" aria-haspopup="dialog"><img src="images/workspace-name.webp" alt="布局左上角的 Picnic Guide 是当前工作区名称，点它可以切换。" loading="lazy" decoding="async" width="367" height="87"><span>查看原图 ↗</span></a></p>
+<p>这只是一种分法。你也可以给一个大项目单独开工作区，里面几页分别用来查资料、写初稿和改稿。切换工作区会改变屏幕上显示的内容，文件和账号的访问权限保持不变。</p>
+<h2 id="给助手发文件和消息">给助手发文件和消息</h2>
+<p>假设朋友也发来了一份野餐清单，文件还在 Mac 的「下载」文件夹里。想让 Codex 对照两份清单看看漏了什么，可以直接把朋友那份作为附件发过去。</p>
+<h3 id="把文件交给-codex">把文件交给 Codex</h3>
+<ol>
+<li>切回 <strong>Beach Picnic</strong> 标签页，点 <strong>Picnic planner</strong> 窗格。确认对话后，点<strong>回形针</strong>，选 <strong>Add files…</strong>，找到朋友发来的文件。也可以直接从访达把文件拖进输入框。</li>
+<li>回形针旁的数字表示已添加的文件数。选错了，再点回形针，点 <strong>Remove</strong> 开头、带有对应文件名的那一项。</li>
+<li>输入「请对照这份附件和 picnic.txt，列出朋友提到、我们还没带的东西」，点 <strong>Send</strong>。</li>
+<li>在弹出的窗口里核对会话名称和文件名。确认后点 <strong>Upload and Send</strong>（上传并发送）。</li>
+</ol>
+<p><a class="shot" href="images/attachments.webp" aria-haspopup="dialog"><img src="images/attachments.webp" alt="回形针菜单中有 Add files 和文件上传位置。" loading="lazy" decoding="async" width="248" height="73"><span>查看原图 ↗</span></a></p>
+<p>回形针是灰色的？先看看是不是选中了 Shell。点回 Codex 对话再试。</p>
+<p>一次也可以选多个文件，不用挨个复制路径。要发截图，可以先把它存成图片文件，再用回形针添加。</p>
+<h3 id="打开助手做好的文件">打开助手做好的文件</h3>
+<p>如果你让 Codex 或 Claude Code 把两份清单合并成一个新文件，最省事的办法是让它在回复里附上完整路径，按住 <strong>Command</strong> 点路径就能打开。</p>
+<ul>
+<li><strong>路径点不开</strong>　用鼠标选中完整路径，包括开头的斜杠和最后的文件名，再按 <strong>⌘⌥.</strong>（英文句号）。</li>
+<li><strong>想看看旁边还有哪些文件</strong>　按 <strong>⌘⌥F</strong> 打开文件浏览器（File Browser），确认上面显示 <strong>Local</strong>，双击文件就能打开。</li>
+</ul>
+<p><a class="shot" href="images/file-browser.webp" aria-haspopup="dialog"><img src="images/file-browser.webp" alt="在本机文件浏览器里打开 Beach Picnic，可以看到 picnic.txt。" loading="lazy" decoding="async" width="488" height="200"><span>查看原图 ↗</span></a></p>
+<p><strong>手里已经有路径了？</strong> 点最后一个文件夹名右侧的空白处，整行就变成输入框。粘贴文件夹路径，按回车就能过去。</p>
+<p><a class="shot" href="images/file-path.webp" aria-haspopup="dialog"><img src="images/file-path.webp" alt="点击路径末尾的空白处后，文件夹名称变成可编辑的完整路径。" loading="lazy" decoding="async" width="488" height="192"><span>查看原图 ↗</span></a></p>
+<p>如果还想把地址交给另一位助手，右键点文件，选 <strong>Copy Path</strong>。</p>
+<p><a class="shot" href="images/copy-path.webp" aria-haspopup="dialog"><img src="images/copy-path.webp" alt="右键菜单里的 Copy Path 可以复制文件路径。" loading="lazy" decoding="async" width="488" height="422"><span>查看原图 ↗</span></a></p>
+<h3 id="追问回复里的一句话">追问回复里的一句话</h3>
+<p>假如 Codex 建议带一种你没听过的东西，可以用鼠标选中那句话，按 <strong>⌘⌥G</strong>，或点输入栏旁的引号按钮 <strong>Quote selection</strong>。先看原话有没有出现在输入框。如果没有，直接复制粘贴这句话。再补上「家里有什么东西可以代替它？」一起发送。</p>
+<p><a class="shot" href="images/quote.webp" aria-haspopup="dialog"><img src="images/quote.webp" alt="引号按钮在回形针和三点菜单之间。" loading="lazy" decoding="async" width="186" height="40"><span>查看原图 ↗</span></a></p>
+<h3 id="写好几行再发送">写好几行再发送</h3>
+<p>如果你按回车原本是想换行，消息却发出去了，可以在输入栏的 <strong>⋯ → Send shortcut</strong> 里改一下。</p>
+<ul>
+<li><strong>Cmd+Enter sends</strong>　回车换行，写完按 <strong>⌘ + 回车</strong> 发送。</li>
+<li><strong>Enter sends</strong>　回车发送，按 <strong>Shift + 回车</strong> 换行。</li>
+</ul>
+<p><a class="shot" href="images/send-keys.webp" aria-haspopup="dialog"><img src="images/send-keys.webp" alt="Send shortcut 子菜单里有两种发送方式。" loading="lazy" decoding="async" width="320" height="59"><span>查看原图 ↗</span></a></p>
+<h2 id="用语音输入和回听录音">用语音输入和回听录音</h2>
+<p>要改的细节一多，说出来可能比打字快。比如「改成十点出发，现在一共三个人，带一个保温袋就够了」。你可以先说，检查一遍数字，再发给 Codex。</p>
+<p>使用 Codex 转写时，音频会发往 ChatGPT 的转写服务。使用额度和费用取决于所选的服务和账号。</p>
+<h3 id="第一次用先试一下麦克风">第一次用，先试一下麦克风</h3>
+<p>按 <strong>⌘⌥0</strong>，打开 <strong>Setup &amp; diagnostics</strong>，选 <strong>This computer</strong>，展开 <strong>Dictate</strong>（听写）。显示 <strong>Verified</strong> 就能直接回到对话里。只在 Polar Station 里用语音，无需打开 <strong>Global dictation</strong>。</p>
+<p><a class="shot" href="images/dictate.webp" aria-haspopup="dialog"><img src="images/dictate.webp" alt="听写已验证，麦克风权限、账号、语音服务和录音测试都已通过。" loading="lazy" decoding="async" width="348" height="343"><span>查看原图 ↗</span></a></p>
+<ol>
+<li>点 <strong>Allow Microphone</strong>，在 Mac 弹出的提示中允许使用麦克风。已经允许的话，继续下一步。</li>
+<li>在 <strong>Microphone</strong> 旁点 <strong>Change</strong>，点 <strong>Test mic</strong> 说句话。音量条跟着动，就点 <strong>Stop test</strong>，再点 <strong>Save microphone</strong>。</li>
+</ol>
+<p><a class="shot" href="images/mic-test.webp" aria-haspopup="dialog"><img src="images/thumbs/mic-test.webp" alt="选择输入设备后，可以点 Test mic 做本机测试，再点 Save microphone。" loading="lazy" decoding="async" width="348" height="559"><span>查看原图 ↗</span></a></p>
+<p>最后，确认 <strong>Account</strong> 显示 <strong>Connected</strong>。如果刚登录过 Codex，可以点 <strong>Recheck</strong>。如果有 <strong>Try Dictate</strong>，点它，说一句话，再点 <strong>Stop</strong>。看到 <strong>Verified</strong> 后，按 <strong>⌘⌥0</strong> 关掉设置。</p>
+<h3 id="说完先改改好再发">说完先改，改好再发</h3>
+<p>点一下要接收消息的对话，再点底部的麦克风。说完再点一次，预览里就会出现文字。</p>
+<p><a class="shot" href="images/voice.webp" aria-haspopup="dialog"><img src="images/voice.webp" alt="麦克风用来开始听写，右边的小箭头打开以前的记录。" loading="lazy" decoding="async" width="101" height="40"><span>查看原图 ↗</span></a></p>
+<p>想保留原话，选 <strong>Insert</strong>。想先把口述内容整理一下，可以试试 <strong>Refine and Insert</strong>。文字进入输入框后，检查人名、时间和数字，再点 <strong>Send</strong>。</p>
+<h3 id="回听原话或核对发出去的消息">回听原话，或核对发出去的消息</h3>
+<p>你记得自己说的是十点，又好像在发送前改成了十点半。底部有两个小箭头，各能帮你找回其中一个版本。</p>
+<p><a class="shot" href="images/history.webp" aria-haspopup="dialog"><img src="images/history.webp" alt="麦克风旁和 Send 旁各有一个向下的小箭头。" loading="lazy" decoding="async" width="220" height="40"><span>查看原图 ↗</span></a></p>
+<ul>
+<li><strong>麦克风旁的箭头</strong>打开 <strong>Dictate History</strong>。选一条记录，能看到当时的转写文字。如果录音还在，还能点 <strong>Listen / Pause</strong> 播放原声。</li>
+<li><strong>Send 旁的箭头</strong>打开 <strong>Send history</strong>。这里能看到最近从输入栏发出的消息和发送状态。这个窗格还没有发送记录时，箭头是灰色的。点 <strong>Copy</strong> 复制原文，粘贴到输入框里就能核对。需要给另一个助手交代同一件事时，也可以这样复用。</li>
+</ul>
+<p><a class="shot" href="images/send-history.webp" aria-haspopup="dialog"><img src="images/send-history.webp" alt="发送历史里显示 Copy、Sent 和打包清单问题的开头。" loading="lazy" decoding="async" width="480" height="66"><span>查看原图 ↗</span></a></p>
+<p>如果消息没发成功，输入框又是空的，可以点 <strong>Restore</strong> 把原文放回来。如果显示 <strong>Result unknown</strong>，先点 <strong>Check receipt</strong> 查看发送结果，免得同一个要求发两遍。</p>
+<h2 id="常用快捷键速查">常用快捷键速查</h2>
+<p>忘了某个快捷键时，在主窗口按住 <strong>⌘⌥</strong> 就能看到提示。下表中的 <strong>⌘</strong> 是 Command，<strong>⌥</strong> 是 Option。</p>
+<p>例如，图里的 <strong>Read the list</strong> 是 2 号窗格，按 <strong>⌘⌥2</strong> 就能选中它。</p>
+<p><a class="shot" href="images/keys.webp" aria-haspopup="dialog"><img src="images/thumbs/keys.webp" alt="Layout 里有两个编号，1 是 Packing list，2 是 Read the list。" loading="lazy" decoding="async" width="736" height="175"><span>查看原图 ↗</span></a></p>
+<table>
+<thead>
+<tr>
+<th>想做的事</th>
+<th>快捷键</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>打开或收起设置</td>
+<td>⌘⌥0</td>
+</tr>
+<tr>
+<td>新开 Codex 对话</td>
+<td>⌘⌥K</td>
+</tr>
+<tr>
+<td>继续以前的 Codex 对话</td>
+<td>⌘⌥L</td>
+</tr>
+<tr>
+<td>搜索以前的对话</td>
+<td>⌘⌥/</td>
+</tr>
+<tr>
+<td>新开终端，或在弹窗里改选 Claude</td>
+<td>⌘⌥J</td>
+</tr>
+<tr>
+<td>打开布局侧边栏，再按一次查看会话</td>
+<td>⌘⌥S</td>
+</tr>
+<tr>
+<td>在专注和总览之间切换</td>
+<td>⌘⌥M</td>
+</tr>
+<tr>
+<td>切换窗格</td>
+<td>⌘⌥↑ 或 ⌘⌥↓</td>
+</tr>
+<tr>
+<td>按编号选窗格</td>
+<td>⌘⌥ 加数字 1 至 9</td>
+</tr>
+<tr>
+<td>切换标签页</td>
+<td>⌘⌥← 或 ⌘⌥→</td>
+</tr>
+<tr>
+<td>刷新会话列表</td>
+<td>⌘⌥U</td>
+</tr>
+<tr>
+<td>新建工作区</td>
+<td>⌘⌥A</td>
+</tr>
+<tr>
+<td>给当前工作区改名</td>
+<td>⌘⌥R</td>
+</tr>
+<tr>
+<td>引用选中的文字</td>
+<td>⌘⌥G</td>
+</tr>
+<tr>
+<td>打开文件浏览器</td>
+<td>⌘⌥F</td>
+</tr>
+<tr>
+<td>打开选中路径对应的文件</td>
+<td>⌘⌥.</td>
+</tr>
+</tbody>
+</table>
+<p><em>截图说明</em>　所有图片均截取自 Mac 上运行的 <a href="https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.3.0">Polar Station 0.3.0</a>。演示工作区叫 Picnic Guide，文件夹和清单是练习用的例子。编辑文件的步骤展示的是草稿。历史记录里展示的是专为本指南创建的两段真实 Codex 对话，一段问带什么，另一段问下雨怎么办。你看到的回复和自动建议的分类可能不同。</p>
+<p><a href="across-computers.html">下一篇 · 在多台电脑上工作（英文）</a></p>
+
+    <footer><a href="index.html">手册首页（英文）</a><a href="#top">返回顶部 ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="上一张">←</button>
+    <button id="next" aria-label="下一张">→</button>
+    <button id="zoom">放大</button>
+    <button id="close" autofocus>关闭</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
+</body>
+</html>

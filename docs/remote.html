@@ -1,25 +1,51 @@
 <!doctype html>
-<!-- Generated from the Markdown edition of this guide. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Connect to a remote host</title>
+  <title>Connect to a remote host · Polar Station</title>
   <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
 </head>
-<body>
-<main>
-<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 5 of 8</p>
-<h1>Connect to a remote host</h1>
-<p>Have the SSH hostname, port and login name ready. Station reads the server fingerprint on first contact. Verify it with the administrator through a separate trusted channel. The example name <strong>Observatory</strong> below stands for your own server.</p>
-<h2>Why we recommend a Polar Private Key</h2>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="Guide">
+      <a href="quick-start.html">Quick Start</a>
+      <a href="guide.html">Part 1 · One Mac</a>
+      <a href="across-computers.html">Part 2 · Multi-host</a>
+      <a href="setup.html" aria-current="page">Setup &amp; help</a>
+    </nav>
+    <a class="language" href="guide-zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#why-we-recommend-a-polar-private-key">Why we recommend a Polar Private Key</a><a href="#when-to-disable-ssh-password-login">When to disable SSH password login</a><a href="#add-the-machine">Add the machine</a><a href="#what-to-check-the-first-time">What to check the first time</a><a href="#when-the-server-fingerprint-changes">When the server fingerprint changes</a><a href="#if-your-computer-is-off-replaced-or-lost">If your computer is off, replaced or lost</a><a href="#connection-options">Connection options</a><a href="#prove-where-commands-run">Prove where commands run</a></nav>
+<nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html">Try Claude Code (experimental)</a><a href="remote.html" aria-current="page">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>Contents</summary><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#why-we-recommend-a-polar-private-key">Why we recommend a Polar Private Key</a><a href="#when-to-disable-ssh-password-login">When to disable SSH password login</a><a href="#add-the-machine">Add the machine</a><a href="#what-to-check-the-first-time">What to check the first time</a><a href="#when-the-server-fingerprint-changes">When the server fingerprint changes</a><a href="#if-your-computer-is-off-replaced-or-lost">If your computer is off, replaced or lost</a><a href="#connection-options">Connection options</a><a href="#prove-where-commands-run">Prove where commands run</a></nav>
+<nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html">Try Claude Code (experimental)</a><a href="remote.html" aria-current="page">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</details>
+    <div class="part">Setup &amp; help &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>Connect to a remote host</h1>
+    <p>Have the SSH hostname, port and login name ready. Station reads the server fingerprint on first contact. Verify it with the administrator through a separate trusted channel. The example name <strong>Observatory</strong> below stands for your own server.</p>
+<h2 id="why-we-recommend-a-polar-private-key">Why we recommend a Polar Private Key</h2>
 <p>A <strong>Polar Private Key</strong> is a hardware-backed SSH key for Polar Station. Look for <strong>Polar SSH private</strong> in the <strong>Key source</strong> menu. When you connect, the server checks a signature against the public key you installed on your account.</p>
 <ul>
 <li><strong>Mac</strong> — Choose <strong>Secure Enclave · Polar SSH private</strong> on a supported Mac. The Secure Enclave protects the ECDSA P-384 key. You can require Touch ID to authorize its use.</li>
 <li><strong>Linux</strong> — Choose <strong>TPM · Polar SSH private</strong> when the private signing service and a compatible Trusted Platform Module (TPM) are available. The service stores encrypted key data on disk. Copying that data to another computer does not transfer the ability to sign.</li>
 </ul>
 <p>Polar Station limits signing to approved accounts and verified servers. On Mac, only the signed Polar Station Host can request those signatures. Station keeps the public key and the settings it needs to use the hardware. It does not save an exportable private key file or offer the key through a general-purpose SSH agent. A script or coding agent cannot simply copy the key into another SSH client. An agent working in an already connected shell still has that account’s permissions.</p>
-<h2>When to disable SSH password login</h2>
+<h2 id="when-to-disable-ssh-password-login">When to disable SSH password login</h2>
 <blockquote>
 <p><strong>Keep your current session open until you have tested another way in.</strong> Installing a public key adds it to your server account. The server controls whether it also accepts passwords. Once SSH password login is disabled, even the correct password will not open a new SSH session.</p>
 </blockquote>
@@ -30,15 +56,15 @@
 </ol>
 <p><strong>If recovery works, we recommend disabling SSH password login.</strong> First sign in with your Polar Private Key in a new session. Once both that key and your recovery route work, disable SSH password login for your account or ask the server administrator to do it. Keep the original session open and test a fresh key-based connection again before disconnecting.</p>
 <p><strong>If you need password login, use a strong password.</strong> Without a working recovery route, keep or restore SSH password login where server policy allows. Use a password manager to generate a random password of at least 16 characters, unique to this account. Make sure you can access the manager if you lose this device. Use the hardware key for everyday sign-ins. If passwords are prohibited, arrange another recovery route with the administrator first.</p>
-<h2>Add the machine</h2>
+<h2 id="add-the-machine">Add the machine</h2>
 <ol>
 <li>
 <p>Press <strong>⌘⌥0</strong> and choose <strong>Remote hosts → + Add host</strong>. Under <strong>SSH backend</strong>, keep the default <strong>Polar SSH</strong> selection. Enter <strong>Host or IP</strong>, <strong>Port</strong> and <strong>Username</strong>. Give the machine a recognizable display name. Replace <code>sky.example</code> and <code>sam</code> with your own server and account.</p>
-<p><img src="images/ssh-setup.png" alt="Add host with Polar SSH selected under SSH backend." /></p>
+<p><a class="shot" href="images/release-ssh-setup.webp" aria-haspopup="dialog"><img src="images/release-ssh-setup.webp" alt="Add host with Polar SSH selected under SSH backend." loading="lazy" decoding="async" width="736" height="651"><span>Enlarge ↗</span></a></p>
 </li>
 <li>
 <p>Under <strong>Sign-in</strong>, check the selected key. Polar SSH preselects a single eligible private P-384 key. If you have several, use <strong>Choose key…</strong>. If you need a new one, click <strong>Create key…</strong>. Keep <strong>Secure Enclave · Polar SSH private</strong> on macOS or <strong>TPM · Polar SSH private</strong> on Linux. Name the key. On Mac, leave authorization on automatic or select <strong>Require Touch ID</strong> if available. Click <strong>Create and use key</strong>.</p>
-<p><img src="images/station-private-key.png" alt="Create key on Mac with Secure Enclave and the recommended ECDSA P-384 key type." /></p>
+<p><a class="shot" href="images/release-station-private-key.webp" aria-haspopup="dialog"><img src="images/release-station-private-key.webp" alt="Create key on Mac with Secure Enclave and the recommended ECDSA P-384 key type." loading="lazy" decoding="async" width="736" height="542"><span>Enlarge ↗</span></a></p>
 <p><em>Touch ID is unavailable on the Mac shown here. The key name helps you recognize the key later.</em></p>
 </li>
 <li>
@@ -51,28 +77,41 @@
 <p>When the connection succeeds, Station saves the host and opens diagnostics. Leave <strong>Auto-connect on launch</strong> on to reconnect next time. Use Touch ID if prompted.</p>
 </li>
 </ol>
-<h2>What to check the first time</h2>
+<h2 id="what-to-check-the-first-time">What to check the first time</h2>
 <p>The key in <strong>Key details</strong> identifies you to the server. The fingerprint in <strong>Trust this SSH server?</strong> identifies the server to you. These two fingerprints belong to different keys.</p>
 <p>For a first connection, leave <strong>Advanced</strong> closed. If your administrator gave you a verified server fingerprint in advance, paste it into <strong>Expected server fingerprint (optional)</strong>. <strong>Test connection</strong> checks the draft without saving the host. Choose <strong>Connect</strong> to save it.</p>
-<h2>When the server fingerprint changes</h2>
+<h2 id="when-the-server-fingerprint-changes">When the server fingerprint changes</h2>
 <p>Polar SSH blocks the connection. Confirm the new fingerprint independently, for example after a server rebuild. Open <strong>Remote hosts → your host → Edit SSH → Replace server fingerprint…</strong>. Check the old and new values, then choose <strong>Replace and Connect</strong>. Cancel keeps the original trust. OpenSSH manages its own known hosts separately.</p>
-<h2>If your computer is off, replaced or lost</h2>
+<h2 id="if-your-computer-is-off-replaced-or-lost">If your computer is off, replaced or lost</h2>
 <ul>
 <li><strong>Powered off</strong> — The device cannot sign while it is off. Shutting down does not erase the key. After startup, unlock the device and authorize the connection if prompted.</li>
 <li><strong>Replacing a computer</strong> — Create a new key on the replacement device. Add its public key to every server and test a fresh connection before retiring the old key. A backup of Station settings alone cannot restore signing access.</li>
 <li><strong>Lost, stolen or damaged</strong> — Use your backup key or console access. Revoke the old public key on every server promptly and ask the administrator to close any active sessions. Losing the computer does not erase its key or guarantee that someone else cannot use it. If the hardware fails or the TPM is cleared, you may permanently lose access to that key.</li>
 </ul>
-<h2>Connection options</h2>
+<h2 id="connection-options">Connection options</h2>
 <p>Polar SSH prefers a hybrid post-quantum key exchange when the server supports it. This protects the connection separately from the key you use to sign in.</p>
 <p>If <strong>Polar SSH private</strong> is unavailable or your server relies on your existing OpenSSH configuration, select <strong>OpenSSH</strong> under <strong>SSH backend</strong> and choose an authorized key. Test the connection and verify the server fingerprint as above.</p>
-<h2>Prove where commands run</h2>
-<p>Press <strong>Option-Command-J</strong>, select <strong>Shell</strong> and <strong>Observatory</strong>, and choose an existing remote folder. Follow any prompt to prepare tmux on that host. Open the session and run each command separately.</p>
-<pre><code class="language-sh">hostname
+<h2 id="prove-where-commands-run">Prove where commands run</h2>
+<p>Press <strong>⌘⌥J</strong>, select <strong>Shell</strong> and <strong>Observatory</strong>, and choose an existing remote folder. Follow any prompt to prepare tmux on that host. Open the session and run each command separately.</p>
+<pre><code>hostname
 pwd
 </code></pre>
 <p>Compare both results with the intended server and folder. A display name may differ from the system hostname. If you see your Mac’s hostname, check which pane and machine you selected.</p>
-<hr />
-<p><a href="claude-code.html">← Try Claude Code</a> · <a href="setup.html">All chapters</a> · <a href="dictate.html">Set up Dictate →</a></p>
-</main>
+<p><a href="across-computers.html#open-a-workspace-on-both-computers">Open a workspace on both computers</a></p>
+
+    <footer><a href="index.html">Guide home</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="Previous image">←</button>
+    <button id="next" aria-label="Next image">→</button>
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
 </body>
 </html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Work across computers · Polar Station</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="Guide">
+      <a href="quick-start.html">Quick Start</a>
+      <a href="guide.html">Part 1 · One Mac</a>
+      <a href="across-computers.html" aria-current="page">Part 2 · Multi-host</a>
+      <a href="setup.html">Setup &amp; help</a>
+    </nav>
+    <a class="language" href="guide-zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#connect-your-server-with-polar-ssh">Connect your server with Polar SSH</a><a href="#open-a-workspace-on-both-computers">Open a workspace on both computers</a><a href="#plan-an-aurora-watch-together">Plan an aurora watch together</a><a href="#open-edit-and-send-files">Open, edit and send files</a><a href="#continue-yesterdays-work">Continue yesterday’s work</a><a href="#find-a-session-with-columbus">Find a session with Columbus</a><a href="#move-from-home-to-another-network">Move from home to another network</a><a href="#work-with-multiple-agents">Work with multiple agents</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>Contents</summary><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#connect-your-server-with-polar-ssh">Connect your server with Polar SSH</a><a href="#open-a-workspace-on-both-computers">Open a workspace on both computers</a><a href="#plan-an-aurora-watch-together">Plan an aurora watch together</a><a href="#open-edit-and-send-files">Open, edit and send files</a><a href="#continue-yesterdays-work">Continue yesterday’s work</a><a href="#find-a-session-with-columbus">Find a session with Columbus</a><a href="#move-from-home-to-another-network">Move from home to another network</a><a href="#work-with-multiple-agents">Work with multiple agents</a></nav>
+</details>
+    <div class="part">Part 2 · Multi-host &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>Work across computers</h1>
+    <p>Build <strong>Aurora Atlas</strong>, a workspace for planning a night under the northern lights. You'll dictate a question to Codex on your Mac, compare a second opinion from Claude Code on a server, then find the conversation again.</p>
+<p>Have your Codex and Claude sign-ins ready. We’ll call your remote server <strong>Observatory</strong>. Get its address, port and username. When you connect, compare the fingerprint Polar Station displays with one supplied by your administrator.</p>
+<p><a href="codex.html">Set up Codex</a> · <a href="claude-code.html">Claude Code (experimental)</a> · <a href="dictate.html">Set up voice input</a></p>
+<h4 id="about-the-screenshots-in-this-part">About the screenshots in this part</h4>
+<p>The examples use Mac controls. <a href="across-computers.html#open-edit-and-send-files">File transfers</a> also cover Linux. Screenshots show Polar Station 0.1 on macOS 26. The aurora workspace illustrations use fictional sessions. Available actions depend on your setup.</p>
+<h2 id="connect-your-server-with-polar-ssh"><span id="server"></span>Connect your server with Polar SSH</h2>
+<p>Press <strong>⌘⌥0</strong> to open <strong>Setup &amp; diagnostics</strong>. Switch to <strong>Remote hosts</strong> and click <strong>+ Add host</strong>.</p>
+<p><a class="shot" href="images/release-remote-hosts.webp" aria-haspopup="dialog"><img src="images/release-remote-hosts.webp" alt="Remote hosts is beside This computer. Add host is at the upper right." loading="lazy" decoding="async" width="599" height="329"><span>Enlarge ↗</span></a></p>
+<h3 id="why-choose-a-polar-private-key">Why choose a Polar Private Key?</h3>
+<p>On a supported Mac, choose <strong>Secure Enclave · Polar SSH private</strong>. Your Mac signs you in without giving scripts or AI agents a private key file to copy. You can require Touch ID when you start work.</p>
+<blockquote>
+<p><strong>We recommend disabling SSH password login once you have a tested backup.</strong> Keep your current session open. Test your Polar Private Key in a new connection, then verify a second key (such as a separate FIDO2 security key) or a server console you can access without this Mac. Only then ask your administrator to disable SSH password login.</p>
+<p><strong>Need to keep password login?</strong> Use a password manager to generate a unique, random password of at least 16 characters. Store it where you can retrieve it without this Mac. Use your hardware key for everyday sign-ins. <a href="remote.html">Plan for a lost device</a>.</p>
+</blockquote>
+<h3 id="add-observatory">Add Observatory</h3>
+<ol>
+<li>
+<p><strong>Add the address.</strong> Keep <strong>Polar SSH</strong> selected. Enter your own <strong>Host or IP</strong>, <strong>Port</strong> and <strong>Username</strong>. Set <strong>Display name</strong> to <strong>Observatory</strong>. The example address and username below are placeholders.</p>
+<p><a class="shot" href="images/release-ssh-setup.webp" aria-haspopup="dialog"><img src="images/release-ssh-setup.webp" alt="Polar SSH selected, with sky.example, port 22, username sam and the display name Observatory." loading="lazy" decoding="async" width="736" height="651"><span>Enlarge ↗</span></a></p>
+</li>
+<li>
+<p><strong>Choose your key.</strong> Under <strong>Sign-in</strong>, Station selects a single eligible private P-384 key automatically. For multiple keys, click <strong>Choose key…</strong>.</p>
+<p>To make a key, click <strong>Create key…</strong>. Keep <strong>Secure Enclave · Polar SSH private</strong>, enter a name and click <strong>Create and use key</strong>. For fingerprint approval, select <strong>Require Touch ID</strong> before creating the key.</p>
+<p><a class="shot" href="images/release-station-private-key.webp" aria-haspopup="dialog"><img src="images/release-station-private-key.webp" alt="Create key with Secure Enclave selected and Observatory as the key name." loading="lazy" decoding="async" width="736" height="542"><span>Enlarge ↗</span></a></p>
+<p><em>The Mac shown here has no Touch ID, so it uses automatic authorization.</em></p>
+</li>
+<li>
+<p><strong>Authorize your key.</strong> If the server already accepts this key, go straight to <strong>Connect</strong>. Otherwise, open <strong>Key details → Copy public key</strong> and ask your administrator to add it to your account. If you have permission to install it yourself, use <strong>Sign in &amp; install public key…</strong> when offered.</p>
+</li>
+<li>
+<p><strong>Verify the server.</strong> Click <strong>Connect</strong>. Leave <strong>Advanced</strong> closed. Station retrieves the server fingerprint. In <strong>Trust this SSH server?</strong>, compare the full SHA-256 fingerprint with the one your administrator provides through a separate trusted channel. Click <strong>Trust and Connect</strong> only if they match. Cancel if you can't verify it.</p>
+</li>
+<li>
+<p>When diagnostics opens for <strong>Observatory</strong>, leave <strong>Auto-connect on launch</strong> on. Check <strong>Station Host</strong> and <strong>tmux</strong> here too. Install and sign in to the agents on this host just as you did on your Mac. Each computer has its own tools and accounts.</p>
+</li>
+</ol>
+<p><strong>Using OpenSSH?</strong> Select <strong>OpenSSH</strong> and an authorized key. Under <strong>Connection method</strong>, use <strong>Host address</strong> for a hostname or IP, or <strong>SSH alias</strong> for an entry in your SSH config. <a href="remote.html">SSH setup and recovery</a></p>
+<p><a href="remote.html#what-to-check-the-first-time">Check the server fingerprint</a> · <a href="remote.html#if-your-computer-is-off-replaced-or-lost">Plan for device loss</a></p>
+<h2 id="open-a-workspace-on-both-computers"><span id="workspace"></span>Open a workspace on both computers</h2>
+<ol>
+<li>
+<p>Press <strong>⌘⌥A</strong> and name the workspace <strong>Aurora Atlas</strong>. Press <strong>⌘⌥J</strong> to open <strong>Add Session</strong>.</p>
+</li>
+<li>
+<p>Choose <strong>Shell → This computer</strong>. Name the session <strong>Forecast</strong>, set <strong>Working directory</strong> to an existing folder such as <code>/tmp</code> and click <strong>New &amp; Open</strong>.</p>
+<p><a class="shot" href="images/release-add-session.webp" aria-haspopup="dialog"><img src="images/release-add-session.webp" alt="A new local Shell named Forecast with /tmp as its working directory." loading="lazy" decoding="async" width="736" height="188"><span>Enlarge ↗</span></a></p>
+</li>
+<li>
+<p>Run <code>pwd</code>. The printed path should match the folder you chose.</p>
+<p><a class="shot" href="images/release-shell-pwd.webp" aria-haspopup="dialog"><img src="images/release-shell-pwd.webp" alt="The Forecast shell prints /tmp, the folder selected in the example." loading="lazy" decoding="async" width="461" height="134"><span>Enlarge ↗</span></a></p>
+</li>
+<li>
+<p>Press <strong>⌘⌥J</strong> again. Choose <strong>Shell → Observatory</strong>, select a folder on the server and click <strong>New &amp; Open</strong>. Run <code>hostname</code> and <code>pwd</code> to check where you're working.</p>
+</li>
+<li>
+<p>Press <strong>⌘⌥S</strong> for <strong>Layout</strong>. Click a tile to focus its pane. Drag the divider between panes to give one more room.</p>
+<p><em>The example shows two local shells. Your remote pane will show Observatory.</em></p>
+<p><a class="shot" href="images/release-two-panes.webp" aria-haspopup="dialog"><img src="images/release-two-panes.webp" alt="Example Layout with two shell panes in Main. The highlighted tile is the focused pane." loading="lazy" decoding="async" width="599" height="470"><span>Enlarge ↗</span></a></p>
+</li>
+</ol>
+<h2 id="plan-an-aurora-watch-together"><span id="aurora"></span>Plan an aurora watch together</h2>
+<p>In <strong>Layout</strong>, choose <strong>Add Tab</strong> to keep your shells available while you compare two agents.</p>
+<ol>
+<li>
+<p><strong>Ask Codex.</strong> Press <strong>⌘⌥K</strong>, choose <strong>Codex → This computer → New</strong>, select your project folder and click <strong>New &amp; Open</strong>. Check that the input bar points to Codex. Click the microphone and say “Plan an aurora watch at the lighthouse. What if clouds roll in?” Click again to stop. Choose <strong>Insert</strong>, review the draft, then click <strong>Send</strong>. Wait for a reply in that pane.</p>
+</li>
+<li>
+<p><strong>Get a second opinion.</strong> In the same tab, press <strong>⌘⌥J</strong> and choose <strong>Claude → Observatory → New</strong>. Select a remote project folder and click <strong>New &amp; Open</strong>. Ask “What could go wrong with a lighthouse aurora watch if the last ferry leaves at nine?” Compare both replies. Use <a href="guide.html#get-to-know-the-window">Layout</a> to add a shell below them.</p>
+<p><em>Example layout · Drag a divider to give either agent more room.</em></p>
+<p><a class="shot" href="images/release-aurora-panes.webp" aria-haspopup="dialog"><img src="images/release-aurora-panes.webp" alt="Illustration of Codex and Claude Code side by side with a shell below." loading="lazy" decoding="async" width="644" height="408"><span>Enlarge ↗</span></a></p>
+</li>
+<li>
+<p><strong>Share the plan.</strong> Save your checklist as <code>aurora.txt</code> on your Mac. Press <strong>⌘⌥F</strong> for <a href="#open-edit-and-send-files">File Browser</a>. Choose <strong>Observatory</strong>, open the destination folder and click <strong>Upload…</strong>. Refresh the folder and double-click the file to check its contents.</p>
+</li>
+<li>
+<p><strong>Find the conversation again.</strong> Press <strong>⌘⌥/</strong> for <a href="#find-a-session-with-columbus">Columbus</a>. In <strong>Search Sessions</strong>, ask <code>What was our backup plan for clouds at the lighthouse?</code> Press Return. Click a result to preview it, check the host, tick the conversation and choose <strong>Open in new tab</strong>.</p>
+</li>
+</ol>
+<h4 id="follow-the-idea-with-idea-explorer-experimental">Follow the idea with Idea Explorer (experimental)</h4>
+<p><strong>Follow the idea.</strong> From the search results, open <a href="idea-explorer.html">Idea Explorer</a> (experimental) to explore related topics.</p>
+<p><em>Example search · The lighthouse session connects Aurora, Cloud gap and Ferry.</em></p>
+<p><a class="shot" href="images/release-aurora-ideas.webp" aria-haspopup="dialog"><img src="images/release-aurora-ideas.webp" alt="Illustration of a lighthouse conversation alongside related topics in Idea Explorer." loading="lazy" decoding="async" width="644" height="408"><span>Enlarge ↗</span></a></p>
+<h2 id="open-edit-and-send-files"><span id="files"></span>Open, edit and send files</h2>
+<p>For remote files, first <a href="remote.html">connect to a host</a>. To follow along, pick a small text file you can safely copy, such as <code>notes.md</code> in your project.</p>
+<p><strong>Press <strong>Option</strong> + <strong>Command</strong> + <strong>F</strong> on Mac or <strong>Ctrl</strong> + <strong>Shift</strong> + <strong>F</strong> on Linux.</strong> File Browser opens in the current tab. Press the shortcut again to focus an existing browser or close it when it has focus.</p>
+<ol>
+<li>Command-click a terminal path on Mac or Ctrl-click it on Linux. Local files open directly. Remote files download over SSH and open as independent local copies. Editing a copy leaves the remote original intact.</li>
+<li>In File Browser, select a host, enter a folder and press Return. Double-click a file to download and open it. <strong>Download To…</strong> lets you choose a new local destination. <strong>Upload…</strong> sends a local file to the displayed remote folder.</li>
+<li>Open <strong>Download History</strong> to find copies and upload results. Select a download to open it with another app or show its local or remote folder. If the local copy has moved, download the original again.</li>
+<li>After saving edits, select <strong>Upload a Copy…</strong> in history. Review the host, folder and new filename. The suggested name includes a short content hash. If the name already exists, choose a different one.</li>
+<li>For a download linked to a Codex session, you can opt in to notify that session. Check the recipient and edit the message before confirming. Files downloaded through independent browsing have no recipient. Notification follows successful upload. If delivery is uncertain, select the upload in history to check or retry the notification without uploading again.</li>
+</ol>
+<h3 id="check-what-reached-the-host">Check what reached the host</h3>
+<p>Refresh the remote folder. Find the new name alongside the original. Open the new file and check one line you changed. If an upload was interrupted, check the folder and history before trying again. If only the notification failed, retry the message from history.</p>
+<h2 id="continue-yesterdays-work"><span id="return"></span>Continue yesterday’s work</h2>
+<h3 id="pick-up-where-you-left-off">Pick up where you left off</h3>
+<p>Reopen Station and return to <strong>Aurora Atlas</strong>. Once <strong>Observatory</strong> reconnects, <a href="guide.html#find-a-past-conversation">resume the conversation</a> and ask the agent to update your checklist with the ferry deadline.</p>
+<h3 id="return-to-a-running-session">Return to a running session</h3>
+<ol>
+<li>Open Polar Station and select the workspace and tab you used yesterday. In the lighthouse example, look for the tab with the forecast shell.</li>
+<li>If a pane says <strong>Reconnecting…</strong>, wait for the connection to return. Check the last few lines before typing. A remote job may have finished while the Mac was asleep.</li>
+<li><a href="guide.html#find-a-missing-pane">Find a missing pane</a></li>
+<li>In a shell at a prompt, run <code>pwd</code>. In an agent conversation, check the last request and reply. Do not type a shell command into an agent prompt.</li>
+</ol>
+<h3 id="bring-back-a-group">Bring back a group</h3>
+<p>Open <strong>Resume</strong> with <strong>⌘⌥L</strong>. On the original machine, select the Codex conversations you want to reopen and review the selection before opening them. For conversations spread across different machines, try <a href="guide.html#search-by-what-you-remember">Columbus</a>.</p>
+<h2 id="find-a-session-with-columbus"><span id="search"></span>Find a session with Columbus</h2>
+<p>Use this when you remember an idea but have forgotten the machine or session title. Start with <a href="guide.html#find-a-past-conversation">an existing conversation</a>. Use a detail from your own work in place of the example.</p>
+<ol>
+<li>Press <strong>⌘⌥/</strong> or open Search with the magnifying glass in Control Center. The search panel opens on the left.</li>
+<li>In <strong>Search Sessions</strong>, type <code>What did we want to try after that cloudy night?</code> and press Return. A distinctive quote, file name or place also works.</li>
+<li>Read the reviewed and remaining counts. If there are more candidates, choose <strong>Review more</strong> to examine another batch. Use <strong>View</strong> to group by host when you recognize the machine.</li>
+<li>Click a result title to preview it. Check the host and the original words in the conversation. <strong>Close preview</strong> returns to the previous view. Tick only the conversations you want to resume.</li>
+<li>Check the selected count and choose <strong>Open in new tab</strong>. If several tabs are needed, the button shows the count. Confirm the last message before continuing.</li>
+</ol>
+<h3 id="narrow-or-repeat-a-search">Narrow or repeat a search</h3>
+<p>Use <strong>Refine</strong> to add a detail such as <code>ferry</code> within the candidates. Use the back arrow to undo a narrowing step. <strong>Clear</strong> starts a fresh search. If a host was offline, reconnect it and repeat the search before concluding that its session is missing.</p>
+<p><a href="guide.html#save-a-group-of-results">Save a group of results</a> · <a href="idea-explorer.html">Idea Explorer (experimental)</a></p>
+<h2 id="move-from-home-to-another-network"><span id="networks"></span>Move from home to another network</h2>
+<p>First <a href="remote.html">verify the destination host</a>. Use one saved host for each computer. For example, <strong>Observatory</strong> may have a local network address and a second address reachable through a gateway.</p>
+<h3 id="add-another-way-to-reach-the-same-computer">Add another way to reach the same computer</h3>
+<ol>
+<li>Open <strong>Settings → Remote hosts</strong>. Select <strong>Observatory</strong> and edit its SSH connection. Keep the working address while you add another.</li>
+<li>Choose <strong>+ Add address</strong> and enter the alternate hostname and port. Only include addresses that reach the same intended server and account.</li>
+<li>For a route through a jump host, first add and verify the gateway as a separate SSH host. In a managed connection, choose that gateway under <strong>Route</strong> on the destination address. The route picker appears when an eligible gateway is available. Keep the other row direct if it works without the gateway.</li>
+<li>Test the connection and save the verified settings. Open a shell on <strong>Observatory</strong>. Check <code>hostname</code> and <code>pwd</code>. The prompt should belong to the destination, even when the route passes through the gateway.</li>
+</ol>
+<p>Station can try multiple configured paths to reach the same host. If the key is waiting for authorization, choose <strong>Unlock and connect</strong> and approve the expected Touch ID request. If a route is unavailable, check that the alternate address or gateway is reachable from the new network.</p>
+<p>During <strong>Reconnecting…</strong>, leave the original pane open. When <strong>Connection restored</strong> appears, inspect the output before repeating any command. When the server is back online, click <strong>Reconnect</strong> once to try immediately. If a connection is already in progress, Station uses that attempt. If the connection fails again, open <strong>Details</strong> and check the network and sign-in status. If the session ended, <a href="guide.html#find-a-past-conversation">resume your work</a> instead.</p>
+<h2 id="work-with-multiple-agents"><span id="agents"></span>Work with multiple agents</h2>
+<p>Imagine you spent yesterday comparing sky observations at a lighthouse. Your notes are on your Mac, the analysis runs on a server and the original idea is somewhere in an old conversation. Use your own folder and host names throughout.</p>
+<h3 id="organize-a-workspace">Organize a workspace</h3>
+<p>With a <a href="first-setup.html">working terminal</a>, try keeping a conversation and a shell visible together. A <strong>workspace</strong> holds your arrangement. A <strong>tab</strong> groups related work. A <strong>pane</strong> is a visible part of a tab. A <strong>session</strong> is the shell or agent you attach to a pane.</p>
+<pre><code>Aurora Atlas                         Workspace
+├── Forecast                         Tab
+│   ├── Codex on Home                Pane with an agent session
+│   └── Shell on Observatory          Pane with a shell session
+└── Notes                            Tab
+    └── Shell on This computer        Pane with a local session
+</code></pre>
+<ol>
+<li>Open <strong>Layout</strong> with <strong>⌘⌥S</strong>. Use the tab menu to <strong>Rename Tab</strong> to <strong>Forecast</strong>.</li>
+<li>Press <strong>⌘⌥J</strong> and open a shell on the same computer or on <a href="remote.html">Observatory</a>. To use an existing session instead, open <strong>Sessions</strong> and choose <strong>Add to Tab</strong>.</li>
+<li>Drag the divider toward the pane you want to shrink. Click inside the larger pane and confirm that the input bar targets the session you clicked.</li>
+<li>In Layout, use <strong>Add Tab</strong> for <strong>Notes</strong> and open a local shell. Switch back to <strong>Forecast</strong>. Both panes should still be there.</li>
+</ol>
+<h3 id="give-each-agent-a-different-job">Give each agent a different job</h3>
+<p>Use two <a href="codex.html">Codex</a> conversations for this exercise. You can also try the experimental <a href="claude-code.html">Claude Code integration</a> for the second conversation. Use a <a href="guide.html#organize-tabs-and-workspaces">workspace</a> with a project folder you can read.</p>
+<ol>
+<li>In <strong>Forecast</strong>, press <strong>⌘⌥K</strong>. Choose the machine and folder containing your notes. Ask Codex, <code>Summarize the latest observation in notes.md. Do not change files.</code> Substitute a file that exists.</li>
+<li>Open <strong>Add Session</strong> again. Start a second Codex session. Set the host and folder explicitly. Ask, <code>List any missing dates in notes.md. Do not change files.</code> If the agents run on different computers, first check that both have the intended version of the file.</li>
+<li>Click the first pane, check its name in the input bar and ask a follow-up. Read the result in that pane. Switching panes changes the recipient. It does not send the other agent a copy of the conversation.</li>
+<li>Open a shell alongside them to inspect the file. To avoid conflicting edits, choose one agent to write and ask the other to review.</li>
+</ol>
+<h4 id="dictate-and-edit-a-message-in-forecast">Dictate and edit a message in Forecast</h4>
+<p><a href="dictate.html">Set up Dictate</a> before starting. In the <strong>Forecast</strong> tab select an agent conversation. Read the input bar target before recording.</p>
+<ol>
+<li>Click the microphone in the input bar. Say “Which ferry reaches the lighthouse before nine?” Watch the level indicator while speaking.</li>
+<li>Click again to stop.</li>
+<li>In the preview, check the wording. Choose <strong>Insert</strong> to put the draft in the input bar. Change “nine” to “21:00” and check the destination again.</li>
+<li>Choose <strong>Send</strong> once. Look for the edited question in the selected conversation. If you chose a shell by mistake, clear the draft before sending anything.</li>
+</ol>
+<p><a href="setup.html">Installation &amp; setup</a> · <a href="troubleshoot.html">Troubleshoot setup</a></p>
+
+    <footer><a href="index.html">Guide home</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="Previous image">←</button>
+    <button id="next" aria-label="Next image">→</button>
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
+</body>
+</html>

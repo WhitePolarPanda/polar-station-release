@@ -1,30 +1,404 @@
 <!doctype html>
-<!-- Generated from the Markdown edition of this guide. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>User Guide</title>
+  <title>Using Polar Station on one Mac · Polar Station</title>
   <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
 </head>
-<body>
-<main>
-<p><a href="index.html">Polar Station</a> / User Guide</p>
-<h1>User Guide</h1>
-<p>Imagine you spent yesterday comparing sky observations at a lighthouse. Your notes are on your Mac, the analysis runs on a server and the original idea is somewhere in an old conversation. Follow the links in order or pick one task. Use your own folder and host names throughout.</p>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="Guide">
+      <a href="quick-start.html">Quick Start</a>
+      <a href="guide.html" aria-current="page">Part 1 · One Mac</a>
+      <a href="across-computers.html">Part 2 · Multi-host</a>
+      <a href="setup.html">Setup &amp; help</a>
+    </nav>
+    <a class="language" href="guide-zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#get-to-know-the-window">Get to know the window</a><a href="#set-up-your-mac">Set up your Mac</a><a href="#make-a-packing-list-with-codex">Make a packing list with Codex</a><a href="#read-the-file-beside-the-chat">Read the file beside the chat</a><a href="#get-a-second-opinion">Get a second opinion</a><a href="#find-a-past-conversation">Find a past conversation</a><a href="#organize-tabs-and-workspaces">Organize tabs and workspaces</a><a href="#work-with-files-and-messages">Work with files and messages</a><a href="#dictate-and-replay-a-message">Dictate and replay a message</a><a href="#keyboard-shortcuts">Keyboard shortcuts</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>Contents</summary><nav class="contents" aria-label="On this page">
+  <h2>On this page</h2>
+<a href="#get-to-know-the-window">Get to know the window</a><a href="#set-up-your-mac">Set up your Mac</a><a href="#make-a-packing-list-with-codex">Make a packing list with Codex</a><a href="#read-the-file-beside-the-chat">Read the file beside the chat</a><a href="#get-a-second-opinion">Get a second opinion</a><a href="#find-a-past-conversation">Find a past conversation</a><a href="#organize-tabs-and-workspaces">Organize tabs and workspaces</a><a href="#work-with-files-and-messages">Work with files and messages</a><a href="#dictate-and-replay-a-message">Dictate and replay a message</a><a href="#keyboard-shortcuts">Keyboard shortcuts</a></nav>
+</details>
+    <div class="part">Part 1 · One Mac &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>Using Polar Station on one Mac</h1>
+    <p>Polar Station lets you keep several AI conversations and terminals in one window. On the left, you can ask an assistant to change a file. On the right, you can check the result. Give each project its own tab and the conversations you need will be right where you left them when you switch back.</p>
+<p>In this guide, you’ll ask an AI assistant called Codex to make a <strong>packing list for a beach picnic</strong>. You’ll open the list on your Mac, ask Codex to add a meeting time, and check the first line of the updated file. You’ll need an account with access to Codex. You don’t need to know how to code.</p>
+<p>If you’ve used Codex in Terminal on this Mac, you can <a href="#find-a-past-conversation">pick up an earlier conversation</a> after <a href="#set-up-your-mac">setup</a>. If you only want a terminal, <a href="#check-the-connection-and-terminal">check the first two settings</a> and <a href="#open-a-shell">open a shell</a>. You can skip the Codex sign-in.</p>
+<h2 id="get-to-know-the-window">Get to know the window</h2>
+<p>To see what’s open, hold <strong>Command (⌘)</strong> and <strong>Option (⌥)</strong> and press <strong>S</strong>. This opens <strong>Layout</strong>, a map of your window. The guide writes that shortcut as <strong>⌘⌥S</strong>.</p>
+<p><a class="shot" href="images/overview.webp" aria-haspopup="dialog"><img src="images/thumbs/overview.webp" alt="The Picnic Guide workspace contains two tabs. Beach Picnic has two terminals and a Codex conversation. Upgrade Past has two terminals." loading="lazy" decoding="async" width="367" height="570"><span>Enlarge ↗</span></a></p>
+<p>Here’s how the map works.</p>
+<ul>
+<li><strong>Picnic Guide</strong> at the top is the <strong>workspace</strong>. It holds the set of tabs you want to see together.</li>
+<li><strong>Beach Picnic</strong> and <strong>Upgrade Past</strong> are two <strong>tabs</strong>. Click a tab to switch projects. Each tab remembers its own arrangement.</li>
+<li>Each rectangle inside a tab is a <strong>pane</strong>. In <strong>Beach Picnic</strong>, panes 1 and 2 are terminals where you can type commands. Pane 3 is a conversation with Codex, an AI assistant.</li>
+</ul>
+<p>Click a pane and look at the left end of the input bar along the bottom of the window. Here it shows <strong>3</strong> and <strong>Picnic planner</strong>, so your next message will go to that conversation.</p>
+<p><a class="shot" href="images/input-name.webp" aria-haspopup="dialog"><img src="images/input-name.webp" alt="The pane selector shows 3 and the name next to it is local · Picnic planner." loading="lazy" decoding="async" width="287" height="40"><span>Enlarge ↗</span></a></p>
+<p>Your first workspace may have just one empty tab. That’s enough to get started.</p>
+<h2 id="set-up-your-mac">Set up your Mac</h2>
+<p>If you haven’t installed the app yet, follow the <a href="install.html">Mac installation instructions</a>. Open <strong>Polar Station</strong> from Applications.</p>
+<p>If you already see <strong>Main</strong>, you can use it. To keep this exercise separate from your other projects, press <strong>⌘⌥A</strong>. If you’re at <strong>Open Workspace</strong>, click <strong>New Workspace…</strong> instead. Name the workspace <code>Picnic Guide</code> and click <strong>Create</strong>.</p>
+<p><a class="shot" href="images/workspace.webp" aria-haspopup="dialog"><img src="images/workspace.webp" alt="New Workspace with Picnic Guide entered and Create ready." loading="lazy" decoding="async" width="269" height="162"><span>Enlarge ↗</span></a></p>
+<p>In <strong>Layout</strong>, an empty <strong>Main</strong> tab says <strong>Add a Session to this Tab</strong>. Leave it empty for now.</p>
+<p><a class="shot" href="images/empty-tab.webp" aria-haspopup="dialog"><img src="images/empty-tab.webp" alt="The new workspace contains a single empty tab named Main." loading="lazy" decoding="async" width="367" height="340"><span>Enlarge ↗</span></a></p>
+<h3 id="check-the-connection-and-terminal">Check the connection and terminal</h3>
+<p>Press <strong>⌘⌥0</strong>. If <strong>Setup &amp; diagnostics</strong> is already open, select <strong>This computer</strong>. If you land on another settings page, use the back button to return to <strong>Settings</strong>, then choose <strong>Setup &amp; diagnostics</strong>.</p>
+<p><a class="shot" href="images/settings.webp" aria-haspopup="dialog"><img src="images/settings.webp" alt="Settings with Setup &amp; diagnostics at the top of the list." loading="lazy" decoding="async" width="367" height="492"><span>Enlarge ↗</span></a></p>
 <ol>
-<li><a href="continue.html">Continue yesterday’s work</a></li>
-<li><a href="workspace.html">Organize a workspace</a></li>
-<li><a href="multiple-agents.html">Work with multiple agents</a></li>
-<li><a href="columbus.html">Find a session with Columbus</a></li>
-<li><a href="idea-explorer.html">Idea Explorer (experimental)</a></li>
-<li><a href="computers.html">Work across computers</a></li>
-<li><a href="messages.html">Dictate and edit a message</a></li>
-<li><a href="files.html">Open, edit and send files</a></li>
-<li><a href="shortcuts.html">Keyboard shortcuts and settings</a></li>
+<li><strong>Station Host</strong> runs your sessions on this Mac. Look for <strong>Connected</strong>. If it stays disconnected, click <strong>Retry connection</strong>.</li>
+<li>Under <strong>Terminal</strong>, find <strong>tmux</strong>, the tool Polar Station uses to keep terminals running. If the row says <strong>Needs setup</strong>, click <strong>Setup</strong> to see what it needs.</li>
 </ol>
-<hr />
-<p><a href="index.html">Documentation</a> · <a href="setup.html">Installation &amp; Setup</a></p>
-</main>
+<p><a class="shot" href="images/connection.webp" aria-haspopup="dialog"><img src="images/connection.webp" alt="This computer is selected. Station Host is connected and the tmux row offers Setup." loading="lazy" decoding="async" width="367" height="270"><span>Enlarge ↗</span></a></p>
+<p>Even with tmux installed, you may see an <strong>upgrade</strong> prompt. Read the question before pressing Return. In this example, <code>Y</code> accepts the upgrade and <code>n</code> declines it. If you have work running and want to leave it alone, you can decline and come back later.</p>
+<p><a class="shot" href="images/tmux.webp" aria-haspopup="dialog"><img src="images/thumbs/tmux.webp" alt="The terminal shows the installed version and asks whether to upgrade the tmux client and server." loading="lazy" decoding="async" width="730" height="153"><span>Enlarge ↗</span></a></p>
+<p>After setup, use the refresh arrow beside <strong>Local Diagnostics</strong> to check again. If you only want a terminal, close the panel with <strong>⌘⌥0</strong> and <a href="#open-a-shell">open a shell</a>.</p>
+<h3 id="connect-codex">Connect Codex</h3>
+<p>Scroll to <strong>Codex</strong>. Work down the three rows, skipping any that already have a green checkmark.</p>
+<ol>
+<li><strong>CLI</strong> is the Codex tool on your Mac. If it’s missing, use the install button and follow the prompts. More options appear after installation.</li>
+<li><strong>Account</strong> should say <strong>Signed in</strong>. If needed, click <strong>Sign in to Codex</strong>, finish signing in through your browser, then return and refresh.</li>
+<li><strong>App Server</strong> connects Polar Station to Codex. If it’s unavailable, click <strong>Set up App Server</strong>.</li>
+</ol>
+<p><a class="shot" href="images/codex-setup.webp" aria-haspopup="dialog"><img src="images/codex-setup.webp" alt="The three Codex checks show Installed, Signed in, and Connected." loading="lazy" decoding="async" width="354" height="160"><span>Enlarge ↗</span></a></p>
+<p>Once all three match the picture, press <strong>⌘⌥0</strong> to close the panel.</p>
+<p><a href="first-setup.html">Check the local terminal</a> · <a href="codex.html">Troubleshoot Codex</a></p>
+<h2 id="make-a-packing-list-with-codex">Make a packing list with Codex</h2>
+<h3 id="choose-where-to-save-the-list">Choose where to save the list</h3>
+<p>On your Mac desktop, right-click an empty spot, choose <strong>New Folder</strong>, and name it <code>Beach Picnic</code>. Leave it empty so you’ll know exactly what Codex adds.</p>
+<p>Back in Polar Station, press <strong>⌘⌥K</strong>. The window that opens is called <strong>Add Session</strong>. A session can be a conversation with an assistant or a terminal running on its own.</p>
+<ol>
+<li>Choose <strong>Codex</strong> at the top left and <strong>New</strong> at the top right. Set <strong>Host</strong> to <strong>This computer</strong>.</li>
+<li>Enter <code>Picnic planner</code> under <strong>Session name</strong>. That’s the name you’ll see in Polar Station.</li>
+<li>Next to <strong>Working directory</strong>, click <strong>Browse…</strong>. This is where you choose the folder Codex will work in.</li>
+<li>Click <strong>Home</strong>, then the arrow next to <strong>Desktop</strong>. Click the <strong>name</strong> of the <strong>Beach Picnic</strong> folder to select it. Clicking its arrow takes you inside it instead.</li>
+</ol>
+<p><a class="shot" href="images/folder.webp" aria-haspopup="dialog"><img src="images/thumbs/folder.webp" alt="The checkmark selects Beach Picnic. The arrow to its right opens the folder." loading="lazy" decoding="async" width="736" height="177"><span>Enlarge ↗</span></a></p>
+<p>The path should end in <code>/Desktop/Beach Picnic</code>. The screenshots use a temporary example folder, so the beginning of your path will look different.</p>
+<p><a class="shot" href="images/codex.webp" aria-haspopup="dialog"><img src="images/thumbs/codex.webp" alt="Add Session with Codex, New, This computer, Picnic planner and the Beach Picnic working directory. New &amp; Open is at the bottom right." loading="lazy" decoding="async" width="736" height="456"><span>Enlarge ↗</span></a></p>
+<p>Click <strong>New &amp; Open</strong>. Click inside the new pane, then look for <strong>Picnic planner</strong> in the input bar. If you see <strong>YOLO mode</strong> in the terminal, Codex may make changes without asking. Check your permissions before working with important files.</p>
+<h3 id="send-your-first-message">Send your first message</h3>
+<p>Copy this request into the box along the bottom of the window.</p>
+<blockquote class="prompt">
+<p>Make a list of six things to pack for a beach picnic for two. Save it as picnic.txt.</p>
+</blockquote>
+<p><a class="shot" href="images/write.webp" aria-haspopup="dialog"><img src="images/thumbs/write.webp" alt="The request to create picnic.txt in the bottom input box, ready to send." loading="lazy" decoding="async" width="736" height="38"><span>Enlarge ↗</span></a></p>
+<p>Check the name on the left once more, then click <strong>Send</strong> on the right. If Codex asks for permission to create a file, check the folder and filename before approving.</p>
+<p>When Codex finishes, open <strong>Beach Picnic</strong> in Finder. The folder that was empty a moment ago should now contain <code>picnic.txt</code>. Double-click it to read the list.</p>
+<p><strong>Got a list in the chat but no file?</strong> Ask “Where did you save the list? If you haven’t saved it yet, please save it in the current folder as picnic.txt and give me its full path.” The path is the file’s address on your Mac. Hold <strong>Command</strong> and click it to open the file.</p>
+<h2 id="read-the-file-beside-the-chat">Read the file beside the chat</h2>
+<p>You’ve seen how to open the file in a separate app. To keep the list in view while you talk to Codex, open a terminal next to the conversation.</p>
+<h3 id="open-a-shell">Open a shell</h3>
+<p>A <strong>shell</strong> is the program that reads the commands you type in a terminal. That’s the option to choose in <strong>Add Session</strong>.</p>
+<ol>
+<li>In the same tab, press <strong>⌘⌥J</strong>. Select <strong>Shell</strong>, <strong>New</strong>, and <strong>This computer</strong>.</li>
+<li>For <strong>Session name</strong>, enter <code>Read the list</code>.</li>
+<li>Click <strong>Browse…</strong> beside <strong>Working directory</strong>. Click <strong>Home</strong>, then the arrow beside <strong>Desktop</strong>, then the name <strong>Beach Picnic</strong>. If you skipped the Codex exercise, choose any folder you know.</li>
+</ol>
+<p><a class="shot" href="images/shell.webp" aria-haspopup="dialog"><img src="images/thumbs/shell.webp" alt="Shell is selected. Read the list points to the same Beach Picnic folder." loading="lazy" decoding="async" width="736" height="136"><span>Enlarge ↗</span></a></p>
+<p>If <strong>tmux · Needs setup</strong> appears at the top, the <strong>Setup</strong> button takes you to the <a href="#check-the-connection-and-terminal">tmux setup prompt</a>.</p>
+<p>Click <strong>New &amp; Open</strong> at the bottom right. Once you see a prompt, usually ending in <code>%</code> or <code>$</code>, the terminal is ready.</p>
+<p>If you kept the conversation open, you now have two panes. Click each one in turn and watch the name in the input bar change. Use <strong>Picnic planner</strong> to ask for changes in plain English and <strong>Read the list</strong> to check the file with commands.</p>
+<h3 id="check-what-codex-saved">Check what Codex saved</h3>
+<p>Click inside the <strong>Read the list</strong> terminal. Type each command exactly as shown and press <strong>Return</strong> after each one. You can stop after step 2 if you’re just trying out the terminal.</p>
+<ol>
+<li><code>pwd</code> shows which folder you’re in. Look for <code>Beach Picnic</code> at the end of the path.</li>
+<li><code>ls</code> lists what’s in that folder. The first character is a lowercase L. Look for <code>picnic.txt</code>.</li>
+<li><code>cat picnic.txt</code> prints the contents of the file. Include the space after <code>cat</code>.</li>
+</ol>
+<p><a class="shot" href="images/read.webp" aria-haspopup="dialog"><img src="images/read.webp" alt="The three commands show the Beach Picnic folder, the filename picnic.txt, and a sample list of six items." loading="lazy" decoding="async" width="544" height="235"><span>Enlarge ↗</span></a></p>
+<p>Your six items may be different. If you see <strong>No such file or directory</strong>, compare the folder shown by <code>pwd</code> with the one in the path Codex gave you. Both panes need to be working in the same folder.</p>
+<h3 id="ask-for-a-change-and-check-it">Ask for a change and check it</h3>
+<p>Click <strong>Picnic planner</strong> and send the following message.</p>
+<blockquote class="prompt">
+<p>Add “09:00 Meet at the bus stop” above the list in picnic.txt. Keep all six items.</p>
+</blockquote>
+<p><a class="shot" href="images/change.webp" aria-haspopup="dialog"><img src="images/thumbs/change.webp" alt="A second request in the input bar asks Codex to put a meeting time above the list." loading="lazy" decoding="async" width="736" height="38"><span>Enlarge ↗</span></a></p>
+<p>Once Codex confirms the edit, click <strong>Read the list</strong>, type <code>cat picnic.txt</code> again, and press <strong>Return</strong>. The old output stays on screen. Look at the newest copy at the bottom.</p>
+<p><strong>If the meeting time appears above the six items, you’re done.</strong> You’ve used two panes to make a change and verify it without leaving the tab.</p>
+<p>Next, you can <a href="#get-a-second-opinion">get a second opinion</a>, <a href="#find-a-past-conversation">find an old chat</a>, or <a href="#organize-tabs-and-workspaces">organize your projects</a>. For everyday tasks, you can jump to <a href="#work-with-files-and-messages">files and messages</a>, <a href="#dictate-and-replay-a-message">voice input</a>, or the <a href="#keyboard-shortcuts">shortcut list</a>.</p>
+<h2 id="get-a-second-opinion">Get a second opinion</h2>
+<p>The forecast now says it might rain. Would you pack differently? Open another conversation in the same tab and ask a second assistant to review the list.</p>
+<p>To use Codex again, press <strong>⌘⌥K</strong>, choose <strong>New</strong>, and <a href="#give-the-new-chat-the-same-folder">give the new chat the same folder</a>. To try Claude Code, follow the next steps first.</p>
+<h3 id="try-claude-code">Try Claude Code</h3>
+<p>You’ll need an account with Claude Code access.</p>
+<ol>
+<li>Press <strong>⌘⌥0</strong> and open <strong>Setup &amp; diagnostics</strong>. Select <strong>This computer</strong> and find <strong>Claude Code</strong>. If needed, use the install button and follow the instructions.</li>
+<li>If you see <strong>Sign in to Claude</strong>, click it. After signing in, return to Polar Station, refresh, and check that you’re signed in. Press <strong>⌘⌥0</strong> to close the panel.</li>
+<li>Press <strong>⌘⌥J</strong>. In <strong>Add Session</strong>, click <strong>Shell</strong> and change it to <strong>Claude</strong>. Select <strong>New</strong> and <strong>This computer</strong>.</li>
+</ol>
+<p><a class="shot" href="images/claude-setup.webp" aria-haspopup="dialog"><img src="images/claude-setup.webp" alt="Claude Code on a Mac where the tool is installed and the account is signed in." loading="lazy" decoding="async" width="354" height="95"><span>Enlarge ↗</span></a></p>
+<p><a href="claude-code.html">Claude Code setup</a></p>
+<h3 id="give-the-new-chat-the-same-folder">Give the new chat the same folder</h3>
+<p>Name the session <code>Check the list</code>, choose <strong>Beach Picnic</strong> as the working directory, and click <strong>New &amp; Open</strong>. The example uses Claude.</p>
+<p><a class="shot" href="images/claude.webp" aria-haspopup="dialog"><img src="images/thumbs/claude.webp" alt="The Claude session Check the list has the same Beach Picnic working directory." loading="lazy" decoding="async" width="736" height="141"><span>Enlarge ↗</span></a></p>
+<p>The two assistants can read the same file. Each has its own conversation history, so give the new assistant the details it needs.</p>
+<blockquote class="prompt">
+<p>Read picnic.txt. Two of us are going to the beach by bus. It might rain in the afternoon. Which two items would you add or swap? Just give me suggestions. Leave the file as it is.</p>
+</blockquote>
+<p>If you like one of the suggestions, click <strong>Picnic planner</strong> and tell Codex what to change. Keeping the edits in one conversation helps prevent two assistants from changing the same file at once.</p>
+<h3 id="make-more-room-for-a-long-reply">Make more room for a long reply</h3>
+<p>Click the pane you want to read, then press <strong>⌘⌥M</strong> to switch between two layouts. In the example from the start of the guide, <strong>Picnic planner</strong> moves from the lower right to the large pane on the left.</p>
+<ul>
+<li><strong>Focus</strong> gives the selected pane most of the space on the left and stacks the others on the right.</li>
+<li><strong>Monitor</strong> tiles the panes so you can compare them. Drag the divider to adjust their widths.</li>
+</ul>
+<p><a class="shot" href="images/focus.webp" aria-haspopup="dialog"><img src="images/focus.webp" alt="Picnic planner, pane 3, fills the left side in Focus mode. The two terminals are stacked on the right." loading="lazy" decoding="async" width="367" height="358"><span>Enlarge ↗</span></a></p>
+<p>Hold <strong>⌘⌥</strong> to see the pane numbers. If <strong>Read the list</strong> is number 2, press <strong>2</strong> while holding those keys to bring it to the left. You can also cycle through panes with <strong>⌘⌥↑</strong> and <strong>⌘⌥↓</strong>. Switch back to Monitor with <strong>⌘⌥M</strong> to see the original arrangement.</p>
+<h4 id="how-do-i-keep-two-agents-from-changing-the-same-file">How do I keep two agents from changing the same file?</h4>
+<p>Open a shell alongside them to inspect the file. To avoid conflicting edits, choose one agent to write and ask the other to review.</p>
+<h2 id="find-a-past-conversation">Find a past conversation</h2>
+<p>You remember talking about rain, but which chat had the backup plan? If you recognize the title, try <strong>Resume</strong>. If you remember only what you were doing, <a href="#search-by-what-you-remember">search with Columbus</a>.</p>
+<h3 id="pick-a-conversation-from-the-list">Pick a conversation from the list</h3>
+<p>Press <strong>⌘⌥L</strong>. In <strong>Add Session</strong>, look for <strong>Codex</strong> and <strong>Resume</strong>. Choose <strong>This computer</strong> to see conversations from this Mac, including ones you started with Codex in Terminal.</p>
+<p>Type part of a title in <strong>Search conversations</strong>. Here, <code>picnic</code> brings up two chats. Click <strong>Beach picnic rain plan</strong> and look at <strong>Conversation</strong> on the right.</p>
+<p><a class="shot" href="images/resume.webp" aria-haspopup="dialog"><img src="images/thumbs/resume.webp" alt="Resume is selected. The search for picnic finds Beach picnic rain plan and Picnic planner. The rain plan is highlighted and checked." loading="lazy" decoding="async" width="736" height="177"><span>Enlarge ↗</span></a></p>
+<p>Scroll down on the right to read the exchange. The advice about finding shelter and bringing umbrellas confirms you’ve found the right one. Check the box for that conversation, make sure the bottom says <strong>1 selected</strong>, then click <strong>Resume &amp; Open</strong>.</p>
+<p><a class="shot" href="images/resume-preview.webp" aria-haspopup="dialog"><img src="images/resume-preview.webp" alt="The rain plan includes three tips from Codex. The bottom of the window shows 1 selected and Resume &amp; Open." loading="lazy" decoding="async" width="452" height="280"><span>Enlarge ↗</span></a></p>
+<p><strong>Want both chats?</strong> Check both boxes. The button changes to <strong>Open 2 sessions</strong>. If you’ve archived the chat you’re looking for, try <strong>Filters</strong> → <strong>Archived</strong>.</p>
+<p><a class="shot" href="images/resume-multi.webp" aria-haspopup="dialog"><img src="images/resume-multi.webp" alt="With two boxes checked, the bottom of the window shows 2 selected and Open 2 sessions." loading="lazy" decoding="async" width="309" height="48"><span>Enlarge ↗</span></a></p>
+<h3 id="search-by-what-you-remember">Search by what you remember</h3>
+<p>Press <strong>⌘⌥/</strong> or click the magnifying glass at the bottom of the sidebar. That opens <strong>Columbus</strong>. You can search for a detail from a conversation even if you’ve forgotten its title.</p>
+<p><a class="shot" href="images/search-button.webp" aria-haspopup="dialog"><img src="images/search-button.webp" alt="The magnifying glass between Layout and Settings at the foot of the sidebar opens Columbus." loading="lazy" decoding="async" width="367" height="52"><span>Enlarge ↗</span></a></p>
+<p>Enter <code>beach picnic</code> in <strong>Search Sessions</strong> and press <strong>Return</strong>. You can also describe the task in your own words. Give the app a moment to review the matches.</p>
+<p><a class="shot" href="images/columbus.webp" aria-haspopup="dialog"><img src="images/columbus.webp" alt="Columbus with beach picnic in Search Sessions. The Search button is beside the field." loading="lazy" decoding="async" width="367" height="265"><span>Enlarge ↗</span></a></p>
+<p><strong>Click a title once</strong> to preview the conversation on the right. Here, the first chat answers the rain question. The second has the packing list. Click the other title to compare, or right-click the highlighted title and choose <strong>Close preview</strong> to return to your panes.</p>
+<p><a class="shot" href="images/columbus-preview.webp" aria-haspopup="dialog"><img src="images/thumbs/columbus-preview.webp" alt="Two results are checked. Beach picnic rain plan is highlighted, and its three suggestions appear on the right." loading="lazy" decoding="async" width="736" height="320"><span>Enlarge ↗</span></a></p>
+<p><strong>Check the count before opening a new tab.</strong> In this example both results were already checked. Clicking a title changes the preview and leaves the checkboxes alone. If you only want the packing list, uncheck the rain plan. When the bottom says <strong>1 selected</strong>, click <strong>Open in new tab</strong>.</p>
+<p><a class="shot" href="images/columbus-one.webp" aria-haspopup="dialog"><img src="images/columbus-one.webp" alt="The bottom of Columbus shows 1 selected, Save and Open in new tab." loading="lazy" decoding="async" width="367" height="55"><span>Enlarge ↗</span></a></p>
+<p>To continue in the current tab, double-click the title. If the list is too long, add a detail such as <code>rain</code> in <strong>Refine</strong>. If <strong>Review more</strong> appears, click it to see another batch.</p>
+<h3 id="save-a-group-of-results">Save a group of results</h3>
+<p>The packing list and the rain plan belong together, even if you keep them in different tabs. In <strong>Search</strong>, check both conversations, look for <strong>2 selected</strong> and click <strong>Save…</strong>.</p>
+<p><a class="shot" href="images/columbus-save.webp" aria-haspopup="dialog"><img src="images/columbus-save.webp" alt="The selection count is 2. Save is beside Open in new tab." loading="lazy" decoding="async" width="367" height="55"><span>Enlarge ↗</span></a></p>
+<p>Under <strong>Result name</strong>, enter a name you’ll recognize later, such as <code>Beach picnic for two</code>. Polar Station may suggest a category under <strong>Classification tree</strong>. You can keep the suggestion or fill in a category if it’s blank. Check the titles under <strong>Sessions in this topic</strong>, then click <strong>Save</strong> at the bottom right.</p>
+<p><a class="shot" href="images/saved-form.webp" aria-haspopup="dialog"><img src="images/thumbs/saved-form.webp" alt="Save results shows Beach picnic for two, the suggested Beach picnic planning category, and both checked conversations." loading="lazy" decoding="async" width="736" height="337"><span>Enlarge ↗</span></a></p>
+<p>Next time, open <strong>Columbus</strong> and choose <strong>Saved results</strong>. Click <strong>Beach picnic for two</strong> to see the group. The original conversations stay where they were. New chats won’t join the group automatically.</p>
+<p><a class="shot" href="images/saved-results.webp" aria-haspopup="dialog"><img src="images/saved-results.webp" alt="Saved results lists Beach picnic for two with 2 sessions." loading="lazy" decoding="async" width="367" height="159"><span>Enlarge ↗</span></a></p>
+<h3 id="if-older-conversations-are-missing">If older conversations are missing</h3>
+<p>If a conversation appears in <strong>Resume</strong> but you can’t find it in Columbus, it may be missing from the search index. Click <strong>Scan history…</strong> and check the Codex source on this Mac.</p>
+<ul>
+<li><strong>Incremental</strong> updates conversations that have already been scanned. It skips the others.</li>
+<li><strong>Full history</strong> reads your stored messages from the selected source, including closed sessions. Choose this for a first scan.</li>
+</ul>
+<p><a class="shot" href="images/scan.webp" aria-haspopup="dialog"><img src="images/scan.webp" alt="Scan session history with the local Codex source checked, Full history selected and Start full scan in the lower right." loading="lazy" decoding="async" width="530" height="420"><span>Enlarge ↗</span></a></p>
+<p>If you want to include those older messages, click <strong>Start full scan</strong>. Once the scan finishes, click <strong>Close</strong> and try the search again.</p>
+<p><a href="across-computers.html#find-a-session-with-columbus">Search across computers</a></p>
+<h2 id="organize-tabs-and-workspaces">Organize tabs and workspaces</h2>
+<p>Search helps you find a conversation you haven’t used in a while. For the ones you use every day, keep related panes together in a tab. Each tab keeps its own arrangement, so switching projects brings the right panes back into view.</p>
+<h3 id="name-your-first-tab">Name your first tab</h3>
+<ol>
+<li>With the sidebar closed, press <strong>⌘⌥S</strong> to open <strong>Layout</strong>. It shows a small map of each tab and its panes.</li>
+<li>Look for the <strong>Main</strong> card. Click <strong>⋯</strong> beside the tab name, then choose <strong>Rename…</strong>.</li>
+</ol>
+<p><a class="shot" href="images/layout.webp" aria-haspopup="dialog"><img src="images/layout.webp" alt="The tab menu on Main has Rename and Delete Tab. This example uses two terminal panes." loading="lazy" decoding="async" width="432" height="341"><span>Enlarge ↗</span></a></p>
+<p>Enter <code>Beach Picnic</code> and click <strong>Rename</strong>.</p>
+<p><a class="shot" href="images/rename.webp" aria-haspopup="dialog"><img src="images/rename.webp" alt="Rename Tab with Beach Picnic entered." loading="lazy" decoding="async" width="260" height="136"><span>Enlarge ↗</span></a></p>
+<p>The picture shows two terminals. Your map will show the sessions you opened earlier, including <strong>Check the list</strong> if you tried the second assistant. Renaming a tab leaves the folder in Finder unchanged.</p>
+<h3 id="start-small-and-give-a-project-its-own-tab-later">Start small and give a project its own tab later</h3>
+<p>Imagine you have a few apps you started months ago. Some are unfinished. Others work, but you’d like to improve them. One way to get back to them is to make a tab called <strong>Upgrade Past</strong>. Give each app its own assistant and pane.</p>
+<p>Click <strong>+</strong> at the top of <strong>Layout</strong>. Type <code>Upgrade Past</code> and click <strong>Add</strong>. The new tab becomes active.</p>
+<p><a class="shot" href="images/add-tab.webp" aria-haspopup="dialog"><img src="images/add-tab.webp" alt="Add Tab with Upgrade Past entered and the Add button ready." loading="lazy" decoding="async" width="260" height="178"><span>Enlarge ↗</span></a></p>
+<p>Press <strong>⌘⌥K</strong> for a new Codex conversation. You can give each session the name of an app, such as <code>Budget</code> or <code>Photos</code>. The example below uses two terminals to show the same arrangement.</p>
+<p><a class="shot" href="images/projects.webp" aria-haspopup="dialog"><img src="images/projects.webp" alt="Upgrade Past with a separate pane for Budget and Photos." loading="lazy" decoding="async" width="351" height="240"><span>Enlarge ↗</span></a></p>
+<p>Already have sessions running? With <strong>Layout</strong> open, press <strong>⌘⌥S</strong> again for <strong>Sessions</strong>. Pick the <strong>Target Tab</strong> first. Type part of a name, then click <strong>+</strong> next to the session you want. If prompted, click <strong>Resume &amp; Open</strong>.</p>
+<p><a class="shot" href="images/sessions.webp" aria-haspopup="dialog"><img src="images/sessions.webp" alt="Searching for list in Sessions narrows the list to three sessions. The plus buttons add them to the selected target, Main." loading="lazy" decoding="async" width="367" height="430"><span>Enlarge ↗</span></a></p>
+<p>To rename a session later, right-click its name in <strong>Sessions</strong> and choose <strong>Rename…</strong> or <strong>Rename Session</strong>.</p>
+<p>When <strong>Budget</strong> grows to include monthly reports and spending categories, give it more room. Create a <strong>Budget</strong> tab in Layout and <strong>drag the Budget pane onto the new tab</strong>. Its conversation moves with it. You can move panes between existing tabs the same way.</p>
+<p>If you often choose the same model and options for new Codex sessions, press <strong>⌘⌥K</strong> and set them once. Click <strong>Save as template…</strong>, name the template, and click <strong>Save Template</strong>. Choose it under <strong>Templates</strong> next time. To continue an existing conversation, use <strong>⌘⌥L</strong>.</p>
+<h3 id="put-a-tab-away-for-the-day">Put a tab away for the day</h3>
+<p>In <strong>Layout</strong>, click the tray with a downward arrow beside a tab’s name (<strong>Move to Folded</strong>). The tab leaves the active list. At least one tab must stay visible.</p>
+<p><a class="shot" href="images/folded.webp" aria-haspopup="dialog"><img src="images/thumbs/folded.webp" alt="Beach Picnic stays active. The expanded Folded group holds Upgrade Past and both its panes." loading="lazy" decoding="async" width="367" height="605"><span>Enlarge ↗</span></a></p>
+<p>To bring it back, expand <strong>Folded</strong> and click the tray with an upward arrow (<strong>Restore Tab</strong>).</p>
+<h3 id="hide-or-rearrange-one-pane">Hide or rearrange one pane</h3>
+<p>Click the pane number at the left end of the input bar. In the menu, click the <strong>eye</strong> beside a pane to hide it. The <strong>up and down arrows</strong> move the pane in the list. To switch panes without changing the order, click a name.</p>
+<p><a class="shot" href="images/pane-menu.webp" aria-haspopup="dialog"><img src="images/pane-menu.webp" alt="The pane menu lists Packing list, Read the list and Picnic planner, with an eye and two arrows beside each name." loading="lazy" decoding="async" width="486" height="133"><span>Enlarge ↗</span></a></p>
+<p>Hiding <strong>Packing list</strong> leaves the file and the Codex conversation side by side. In <strong>Layout</strong>, the tab now shows <strong>2 / 3</strong>. Click the crossed-out eye under <strong>Hidden</strong> to bring <strong>Packing list</strong> back. At least one pane must stay visible.</p>
+<p><a class="shot" href="images/hidden-pane.webp" aria-haspopup="dialog"><img src="images/hidden-pane.webp" alt="Two panes are visible. Packing list is in the Hidden row, with a crossed-out eye at the right." loading="lazy" decoding="async" width="367" height="356"><span>Enlarge ↗</span></a></p>
+<p>To remove a session from the tab, click <strong>−</strong> beside it in <strong>Sessions</strong>. Use <strong>+</strong> to add it back. Press <strong>⌘⌥U</strong> to refresh the list. <strong>End Session…</strong> stops the session itself.</p>
+<h3 id="switch-between-home-and-work">Switch between home and work</h3>
+<p>If you fold the same tabs every evening, try putting them in a separate workspace. For example, <strong>Home</strong> could hold <strong>Beach Picnic</strong> and <strong>Upgrade Past</strong>, while <strong>Work</strong> holds your day job.</p>
+<ol>
+<li>Press <strong>⌘⌥R</strong> to rename the current workspace <code>Home</code>. Press <strong>⌘⌥A</strong>, enter <code>Work</code>, and click <strong>Create</strong>. Your new workspace starts with a blank tab.</li>
+<li>To return, open <strong>Layout</strong>, click the workspace name at the top, and choose <strong>Home</strong>. Check the preview and click <strong>Switch Here</strong>. If Home is already open in another window, click <strong>Go to Existing Window</strong>.</li>
+<li>If you left a work project in Home, right-click its tab, choose <strong>Move to Workspace…</strong>, select <strong>Work</strong>, and click <strong>Move</strong>. All the panes in that tab move together.</li>
+</ol>
+<p><a class="shot" href="images/workspace-name.webp" aria-haspopup="dialog"><img src="images/workspace-name.webp" alt="The workspace picker is at the upper left. The current workspace is Picnic Guide." loading="lazy" decoding="async" width="367" height="87"><span>Enlarge ↗</span></a></p>
+<p>You can also give one large project a workspace of its own, with tabs for research, drafting, and revisions. Workspaces control what you see together. Your file permissions and signed-in accounts stay the same.</p>
+<h4 id="what-happens-if-i-remove-a-session-from-a-tab">What happens if I remove a session from a tab?</h4>
+<p>If a session appears in the wrong tab, use <strong>Remove from Tab</strong>, select the intended tab and attach it there. You do not need to stop the running process.</p>
+<p>To tidy up without ending the session, use <strong>Remove from Tab</strong> in Sessions. Ending the session stops the live process. Resuming a saved conversation later cannot restore a stopped shell job.</p>
+<h4 id="find-a-missing-pane"><span id="missing-pane"></span>Find a missing pane</h4>
+<p>If the pane is missing, open <strong>Control Center</strong> with <strong>⌘⌥S</strong>. From <strong>Layout</strong>, press that shortcut again to see <strong>Sessions</strong>. Refresh with <strong>⌘⌥U</strong>. Find the session under the right host and use <strong>Add to Tab</strong> if it is detached.</p>
+<h2 id="work-with-files-and-messages">Work with files and messages</h2>
+<p>A friend sends you another packing list. It’s in Downloads, and you want Codex to compare it with <code>picnic.txt</code>. You can attach the file without copying its path.</p>
+<h3 id="attach-a-file">Attach a file</h3>
+<ol>
+<li>Go back to <strong>Beach Picnic</strong> and click <strong>Picnic planner</strong>. Click the paperclip beside the input box, choose <strong>Add files…</strong>, and select your friend’s file. You can also drag it from Finder into the input box.</li>
+<li>Check the number next to the paperclip. If you chose the wrong file, click the paperclip again and choose the <strong>Remove</strong> item with that filename.</li>
+<li>Type “Compare this list with picnic.txt. What’s missing from ours?” and click <strong>Send</strong>.</li>
+</ol>
+<p><a class="shot" href="images/attachments.webp" aria-haspopup="dialog"><img src="images/attachments.webp" alt="The paperclip menu shows Add files and the upload destination." loading="lazy" decoding="async" width="248" height="73"><span>Enlarge ↗</span></a></p>
+<p>If the paperclip is grey, check the pane name. It’s disabled in a plain shell. Click the Codex conversation first.</p>
+<p>In the confirmation window, check the file, destination, and message. Click <strong>Upload and Send</strong> when you’re ready. For a screenshot, save the image as a file first, then attach it with the paperclip.</p>
+<h3 id="open-a-file-an-assistant-made">Open a file an assistant made</h3>
+<p>Ask Codex or Claude Code to include the full path in its reply. <strong>Command-click</strong> the path to open it. If the path isn’t clickable, select it from the first slash through the filename and press <strong>⌘⌥.</strong> using the period key.</p>
+<p>To see what else is in the folder, press <strong>⌘⌥F</strong> for <strong>File Browser</strong>. Look for <strong>Local</strong> and check the folder names across the top. Double-click a file to open it.</p>
+<p><a class="shot" href="images/file-browser.webp" aria-haspopup="dialog"><img src="images/file-browser.webp" alt="File Browser on Local shows the Beach Picnic folder and picnic.txt." loading="lazy" decoding="async" width="488" height="200"><span>Enlarge ↗</span></a></p>
+<p><strong>Looking in the wrong folder?</strong> Click the empty space just after the last folder name. The row becomes a box where you can paste a folder path. Press <strong>Return</strong> to go there.</p>
+<p><a class="shot" href="images/file-path.webp" aria-haspopup="dialog"><img src="images/file-path.webp" alt="Clicking after Beach Picnic turns the folder names into a single editable path." loading="lazy" decoding="async" width="488" height="192"><span>Enlarge ↗</span></a></p>
+<p>To give another assistant the same file address, right-click the file and choose <strong>Copy Path</strong>.</p>
+<p><a class="shot" href="images/copy-path.webp" aria-haspopup="dialog"><img src="images/copy-path.webp" alt="The shortcut menu for picnic.txt offers Open and Copy Path." loading="lazy" decoding="async" width="488" height="422"><span>Enlarge ↗</span></a></p>
+<p><a href="across-computers.html#open-edit-and-send-files">Open or send files on a remote computer</a></p>
+<h3 id="ask-about-one-line-in-a-reply">Ask about one line in a reply</h3>
+<p>Suppose Codex suggests a dry bag. Select the sentence you want to ask about. Press <strong>⌘⌥G</strong> or click the quotation mark button, <strong>Quote selection</strong>, next to the input box.</p>
+<p><a class="shot" href="images/quote.webp" aria-haspopup="dialog"><img src="images/quote.webp" alt="Quote selection is the quotation mark between the paperclip and the three-dot menu." loading="lazy" decoding="async" width="186" height="40"><span>Enlarge ↗</span></a></p>
+<p>Check that the words appear in the input box. If it stays empty, copy the sentence and paste it into the box. Add “What could I use from home instead?” and send the two together.</p>
+<h3 id="write-several-lines-before-sending">Write several lines before sending</h3>
+<p>If pressing Return sends a message while you’re still writing, open the <strong>⋯</strong> menu beside the quotation mark and choose <strong>Send shortcut</strong>.</p>
+<ul>
+<li><strong>Cmd+Enter sends</strong> lets you press <strong>Return</strong> for a new line and <strong>⌘ + Return</strong> to send.</li>
+<li><strong>Enter sends</strong> lets you press <strong>Return</strong> to send and <strong>Shift + Return</strong> for a new line.</li>
+</ul>
+<p><a class="shot" href="images/send-keys.webp" aria-haspopup="dialog"><img src="images/send-keys.webp" alt="The Send shortcut submenu offers Enter sends and Cmd+Enter sends." loading="lazy" decoding="async" width="320" height="59"><span>Enlarge ↗</span></a></p>
+<h2 id="dictate-and-replay-a-message">Dictate and replay a message</h2>
+<p>Plans change. You now have three people going, a later start, and one cooler bag. You can say all of that in one go, check the details, and send the message when you’re ready.</p>
+<p>When you use Codex for transcription, audio goes to the ChatGPT transcription service. Usage limits and costs depend on your account and the service you choose.</p>
+<h3 id="test-your-microphone">Test your microphone</h3>
+<p>Press <strong>⌘⌥0</strong>, open <strong>Setup &amp; diagnostics</strong> and select <strong>This computer</strong>. Scroll to <strong>Dictate</strong> and expand it. If it says <strong>Verified</strong>, you can skip the test. <strong>Global dictation</strong> is optional for use in other apps.</p>
+<p><a class="shot" href="images/dictate.webp" aria-haspopup="dialog"><img src="images/dictate.webp" alt="A verified Dictate setup shows microphone access allowed, account connected, voice service available and recording test passed." loading="lazy" decoding="async" width="348" height="343"><span>Enlarge ↗</span></a></p>
+<ol>
+<li>Click <strong>Allow Microphone</strong> if it appears and grant access when macOS asks.</li>
+<li>Next to <strong>Microphone</strong>, click <strong>Change</strong>, choose your input device and click <strong>Test mic</strong>. Say a few words. When the level bar moves, click <strong>Stop test</strong> and <strong>Save microphone</strong>.</li>
+</ol>
+<p><a class="shot" href="images/mic-test.webp" aria-haspopup="dialog"><img src="images/thumbs/mic-test.webp" alt="The microphone panel has an input device picker, Test mic, a level meter and Save microphone. This short microphone test stays on the Mac." loading="lazy" decoding="async" width="348" height="559"><span>Enlarge ↗</span></a></p>
+<p>Finally, check that <strong>Account</strong> says <strong>Connected</strong>. If you just signed in, click <strong>Recheck</strong>. If <strong>Try Dictate</strong> appears, click it, say a sentence and click <strong>Stop</strong>. Once you see <strong>Verified</strong>, press <strong>⌘⌥0</strong> to close the panel.</p>
+<h3 id="review-the-words-before-sending">Review the words before sending</h3>
+<p>Click the conversation you want to use. Click the microphone in the input bar, speak, then click it again to stop. A preview shows what Polar Station heard.</p>
+<p><a class="shot" href="images/voice.webp" aria-haspopup="dialog"><img src="images/voice.webp" alt="The microphone starts dictation. The arrow on its right opens previous recordings." loading="lazy" decoding="async" width="101" height="40"><span>Enlarge ↗</span></a></p>
+<p>Choose <strong>Insert</strong> to put the transcript into the input box. <strong>Refine and Insert</strong> tidies up the wording first. Hover over a button to see its name. To review before sending, choose an option without <strong>Send</strong> in its name.</p>
+<p>Check the time, names, and numbers in the input box. You can edit them before clicking <strong>Send</strong>.</p>
+<h4 id="cancel-or-retry-a-recording">Cancel or retry a recording</h4>
+<p>Click again to stop. If you want to discard the take, choose <strong>Cancel</strong>. If transcription fails, use <strong>Retry transcription</strong> when offered.</p>
+<h3 id="compare-what-you-said-with-what-you-sent">Compare what you said with what you sent</h3>
+<p>Was the meeting time ten or ten thirty? Two small arrows in the input bar help you check.</p>
+<p><a class="shot" href="images/history.webp" aria-haspopup="dialog"><img src="images/history.webp" alt="The input bar has one arrow beside the microphone and a second arrow beside Send." loading="lazy" decoding="async" width="220" height="40"><span>Enlarge ↗</span></a></p>
+<p><strong>The arrow beside the microphone</strong> opens <strong>Dictate History</strong>. Pick a recording to read the transcript. If the audio is still available, click <strong>Listen / Pause</strong> to hear your original words.</p>
+<p><strong>The arrow beside Send</strong> opens your send history. It lists recent messages and their delivery status. The arrow is grey if there’s no history for this pane. Choose <strong>Copy</strong> to reuse the exact wording in another pane or paste it into the input box to compare it with the transcript.</p>
+<p><a class="shot" href="images/send-history.webp" aria-haspopup="dialog"><img src="images/send-history.webp" alt="The Send history menu shows Copy, the Sent status and the beginning of the packing list question." loading="lazy" decoding="async" width="480" height="66"><span>Enlarge ↗</span></a></p>
+<p>If a message failed and the input box is empty, choose <strong>Restore</strong> to put the draft back. If the status is <strong>Result unknown</strong>, choose <strong>Check receipt</strong> before trying again so you don’t send the same request twice.</p>
+<h4 id="delete-a-recording-or-change-how-long-its-kept">Delete a recording or change how long it’s kept</h4>
+<p>Open <strong>Settings</strong> and find <strong>Recording history</strong> under Voice. Choose <strong>Open recording history</strong> if prompted. Identify the take by time and check the transcript before reusing it. Use the entry’s delete action to remove an unwanted recording. Review <strong>Retention</strong> for future recordings. Deleting a recording does not recall a message you already sent.</p>
+<p><a href="troubleshoot.html#no-recording-or-no-text">Troubleshoot voice input</a> · <a href="global-dictation.html">Dictate in other Mac apps</a></p>
+<h2 id="keyboard-shortcuts">Keyboard shortcuts</h2>
+<p>Hold <strong>Command (⌘)</strong> and <strong>Option (⌥)</strong> in the main window to see the shortcuts available right now. Keep holding them and press the key for the action you want. Some hints only appear when there’s more than one pane or tab.</p>
+<p>For example, in this layout <strong>Read the list</strong> is pane 2. Press <strong>⌘⌥2</strong> to select it.</p>
+<p><a class="shot" href="images/keys.webp" aria-haspopup="dialog"><img src="images/thumbs/keys.webp" alt="Layout lists two terminals. The right pane, Read the list, is number 2 and displays picnic.txt." loading="lazy" decoding="async" width="736" height="175"><span>Enlarge ↗</span></a></p>
+<table>
+<thead>
+<tr>
+<th>To do this</th>
+<th>Press</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open or close settings</td>
+<td><strong>⌘⌥0</strong></td>
+</tr>
+<tr>
+<td>Start a new Codex conversation</td>
+<td><strong>⌘⌥K</strong></td>
+</tr>
+<tr>
+<td>Resume a Codex conversation</td>
+<td><strong>⌘⌥L</strong></td>
+</tr>
+<tr>
+<td>Search conversations with Columbus</td>
+<td><strong>⌘⌥/</strong></td>
+</tr>
+<tr>
+<td>Open a shell or select Claude</td>
+<td><strong>⌘⌥J</strong></td>
+</tr>
+<tr>
+<td>Open Layout, then press again for Sessions</td>
+<td><strong>⌘⌥S</strong></td>
+</tr>
+<tr>
+<td>Switch between Focus and Monitor</td>
+<td><strong>⌘⌥M</strong></td>
+</tr>
+<tr>
+<td>Switch panes</td>
+<td><strong>⌘⌥↑</strong> or <strong>⌘⌥↓</strong></td>
+</tr>
+<tr>
+<td>Choose a pane by number</td>
+<td><strong>⌘⌥</strong> plus 1–9</td>
+</tr>
+<tr>
+<td>Switch tabs</td>
+<td><strong>⌘⌥←</strong> or <strong>⌘⌥→</strong></td>
+</tr>
+<tr>
+<td>Refresh the sessions list</td>
+<td><strong>⌘⌥U</strong></td>
+</tr>
+<tr>
+<td>Create a workspace</td>
+<td><strong>⌘⌥A</strong></td>
+</tr>
+<tr>
+<td>Rename the current workspace</td>
+<td><strong>⌘⌥R</strong></td>
+</tr>
+<tr>
+<td>Quote selected text</td>
+<td><strong>⌘⌥G</strong></td>
+</tr>
+<tr>
+<td>Open File Browser</td>
+<td><strong>⌘⌥F</strong></td>
+</tr>
+<tr>
+<td>Open a selected file path</td>
+<td><strong>⌘⌥.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>About the screenshots.</em> These are cropped views of <a href="https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.3.0">Polar Station 0.3.0</a> running on a Mac. The <strong>Picnic Guide</strong> workspace uses a sample folder and a prepared packing list. The file-editing prompts show drafts. The history examples use two real Codex conversations created for this guide, one about packing and one about rain. Your replies and suggested categories may differ.</p>
+<h4 id="file-browser-and-global-dictation">File Browser and global dictation</h4>
+<p>Hold <strong>⌘⌥</strong> on Mac.</p>
+<p><strong>F</strong> opens <a href="#open-a-file-an-assistant-made">File Browser</a>, focuses it if another pane is active, or closes it if already focused. On Linux use <strong>Ctrl-Shift-F</strong>.</p>
+<p>For <a href="global-dictation.html">global dictation</a>, check the binding shown in Voice settings. The default Mac gesture is to hold <strong>Fn</strong>. Inside Station you can also click the microphone.</p>
+<p><a href="across-computers.html">Next · Work across computers</a></p>
+
+    <footer><a href="index.html">Guide home</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="Previous image">←</button>
+    <button id="next" aria-label="Next image">→</button>
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
 </body>
 </html>

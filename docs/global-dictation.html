@@ -1,26 +1,59 @@
 <!doctype html>
-<!-- Generated from the Markdown edition of this guide. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Use global dictation on Mac</title>
+  <title>Use global dictation on Mac · Polar Station</title>
   <link rel="stylesheet" href="guide.css">
+  <script defer src="reader.js"></script>
 </head>
-<body>
-<main>
-<p><a href="index.html">Polar Station</a> / <a href="setup.html">Installation &amp; Setup</a> · Chapter 7 of 8</p>
-<h1>Use global dictation on Mac</h1>
-<p>First <a href="dictate.html">check Dictate inside Polar Station</a>. If you only dictate in Station, you can skip this optional setup.</p>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="bar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✦</span> Polar Station</a>
+    <nav class="chapters" aria-label="Guide">
+      <a href="quick-start.html">Quick Start</a>
+      <a href="guide.html">Part 1 · One Mac</a>
+      <a href="across-computers.html">Part 2 · Multi-host</a>
+      <a href="setup.html" aria-current="page">Setup &amp; help</a>
+    </nav>
+    <a class="language" href="guide-zh-cn.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+  </div>
+</header>
+<div class="page">
+  <aside><nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html">Try Claude Code (experimental)</a><a href="remote.html">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html" aria-current="page">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</aside>
+  <main id="content">
+    <details class="outline"><summary>Contents</summary><nav aria-label="Setup &amp; help"><h2>Setup &amp; help</h2>
+<a href="install.html">Install Polar Station</a><a href="first-setup.html">Set up your local terminal</a><a href="codex.html">Set up Codex</a><a href="claude-code.html">Try Claude Code (experimental)</a><a href="remote.html">Connect to a remote host</a><a href="dictate.html">Set up and test Dictate</a><a href="global-dictation.html" aria-current="page">Use global dictation on Mac</a><a href="idea-explorer.html">Idea Explorer (experimental)</a><a href="troubleshoot.html">Troubleshoot setup</a></nav>
+</details>
+    <div class="part">Setup &amp; help &nbsp; / &nbsp; macOS &nbsp; · &nbsp; 0.3.1</div>
+    <h1>Use global dictation on Mac</h1>
+    <p>First <a href="dictate.html">check Dictate inside Polar Station</a>. If you only dictate in Station, you can skip this optional setup.</p>
 <ol>
-<li>Press <strong>Option-Command-0</strong>. Under <strong>Global dictation · Optional</strong>, choose <strong>Enable Global Dictation…</strong> if shown.</li>
+<li>Press <strong>⌘⌥0</strong>. Under <strong>Global dictation · Optional</strong>, choose <strong>Enable Global Dictation…</strong> if shown.</li>
 <li>Follow the macOS prompt. If you see <strong>Open Accessibility Settings…</strong>, open it and allow Polar Station under <strong>Privacy &amp; Security → Accessibility</strong>. This lets Station insert text into another app.</li>
 <li>Return to Station and check the active shortcut in <strong>Voice</strong> settings. If Fn also triggers a macOS action, use <strong>Open Keyboard Settings…</strong> and set <strong>Press Globe key</strong> to <strong>Do Nothing</strong>, or choose a different shortcut. Use <strong>Retry shortcut</strong> if offered.</li>
 <li>Click in an empty TextEdit document. With the default binding, hold <strong>Fn</strong>, say “Meet at the lighthouse”, then release. Keep the insertion point in TextEdit. Check the text before using it.</li>
 </ol>
 <p>If the recording works but text does not appear, try a plain text field and recheck Accessibility. To revoke cross-app input, turn off Polar Station in <strong>Privacy &amp; Security → Accessibility</strong>. The global shortcut may also stop working. You can still use the microphone button inside Station.</p>
-<hr />
-<p><a href="dictate.html">← Set up Dictate</a> · <a href="setup.html">All chapters</a> · <a href="troubleshoot.html">Troubleshoot setup →</a></p>
-</main>
+<p><a href="guide.html#dictate-and-replay-a-message">Dictate and replay a message</a></p>
+
+    <footer><a href="index.html">Guide home</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</div>
+<dialog aria-labelledby="description">
+  <div class="toolbar">
+    <span id="count" aria-live="polite"></span>
+    <button id="prev" aria-label="Previous image">←</button>
+    <button id="next" aria-label="Next image">→</button>
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div class="view"></div>
+  <p id="description"></p>
+</dialog>
 </body>
 </html>
