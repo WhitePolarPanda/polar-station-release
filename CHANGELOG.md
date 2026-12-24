@@ -1,5 +1,9 @@
 # Release history
 
+## [0.4.0](https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.4.0) · 2026-12-24
+
+When a workspace fills up, open **Tab List** and type part of a title to jump back to the right terminal, file, or conversation. The list also finds tabs you folded earlier.
+
 ## [0.3.1](https://github.com/WhitePolarPanda/polar-station-release/releases/tag/v0.3.1) · 2026-12-23
 
 When a saved SSH host comes back online, click **Reconnect** to try again right away. On Mac, Tool Setup now waits for the installer terminal to appear before reporting a startup problem.
